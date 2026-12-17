@@ -3,16 +3,19 @@
     "version": "1.0.0",
     "private": true,
     "workspaces": [
-        "frontend",
-        "backend",
+        "front",
+        "back",
         "packages/shared"
     ],
     "scripts": {
+        "dev": "node scripts/dev.mjs",
         "dev:frontend": "npm run dev --workspace=frontend",
         "dev:backend": "npm run start:dev --workspace=backend",
         "build:frontend": "npm run build --workspace=frontend",
         "build:backend": "npm run build --workspace=backend",
-        "build": "npm run build:frontend && npm run build:backend",
+        "build:shared": "node front/node_modules/typescript/bin/tsc -p packages/shared/tsconfig.json",
+        "build": "npm run build:shared && npm run build:frontend && npm run build:backend",
+        "typecheck": "npm run build",
         "test:backend": "npm run test --workspace=backend",
         "test:e2e": "playwright test",
         "test:e2e:ui": "playwright test --ui"
