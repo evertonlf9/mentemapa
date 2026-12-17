@@ -1,0 +1,632 @@
+[
+    {
+        "id": "fraction-01",
+        "prompt": "Na fração 3/5, o que representa o número 3?",
+        "group": "fraction-concepts",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "As partes consideradas"
+            },
+            {
+                "id": "option-b",
+                "label": "O total de partes iguais"
+            },
+            {
+                "id": "option-c",
+                "label": "O tamanho do inteiro"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Pode haver confusão entre numerador e denominador."
+    },
+    {
+        "id": "fraction-02",
+        "prompt": "Na fração 3/5, o que representa o número 5?",
+        "group": "fraction-concepts",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "As partes pintadas"
+            },
+            {
+                "id": "option-b",
+                "label": "O total de partes iguais"
+            },
+            {
+                "id": "option-c",
+                "label": "A quantidade de inteiros"
+            }
+        ],
+        "correctOptionId": "option-b",
+        "misconception": "Pode haver confusão entre numerador e denominador."
+    },
+    {
+        "id": "fraction-03",
+        "prompt": "O que significa a fração 1/4?",
+        "group": "fraction-concepts",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "Um inteiro dividido em quatro partes iguais, considerando uma"
+            },
+            {
+                "id": "option-b",
+                "label": "Quatro inteiros divididos em uma parte"
+            },
+            {
+                "id": "option-c",
+                "label": "Um mais quatro"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Vale revisar o significado das partes indicadas pelo numerador e denominador."
+    },
+    {
+        "id": "fraction-04",
+        "prompt": "Uma figura foi dividida em 6 partes iguais e 2 foram pintadas. Qual fração está pintada?",
+        "group": "fraction-concepts",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "6/2"
+            },
+            {
+                "id": "option-b",
+                "label": "2/6"
+            },
+            {
+                "id": "option-c",
+                "label": "2/4"
+            }
+        ],
+        "correctOptionId": "option-b",
+        "misconception": "Pode haver troca entre as partes consideradas e o total de partes."
+    },
+    {
+        "id": "fraction-05",
+        "prompt": "Qual fração é maior: 1/3 ou 1/5?",
+        "group": "fraction-concepts",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "1/3"
+            },
+            {
+                "id": "option-b",
+                "label": "1/5"
+            },
+            {
+                "id": "option-c",
+                "label": "São iguais"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Denominador maior não significa que cada parte seja maior."
+    },
+    {
+        "id": "fraction-06",
+        "prompt": "Qual fração equivale a 1/2?",
+        "group": "fraction-concepts",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "1/4"
+            },
+            {
+                "id": "option-b",
+                "label": "2/3"
+            },
+            {
+                "id": "option-c",
+                "label": "2/4"
+            }
+        ],
+        "correctOptionId": "option-c",
+        "misconception": "Pode ser necessário praticar frações equivalentes."
+    },
+    {
+        "id": "fraction-07",
+        "prompt": "Qual fração equivale a 3/4?",
+        "group": "fraction-concepts",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "6/8"
+            },
+            {
+                "id": "option-b",
+                "label": "3/8"
+            },
+            {
+                "id": "option-c",
+                "label": "4/6"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Frações equivalentes representam a mesma quantidade."
+    },
+    {
+        "id": "fraction-08",
+        "prompt": "Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?",
+        "group": "fraction-concepts",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "8/3"
+            },
+            {
+                "id": "option-b",
+                "label": "3/8"
+            },
+            {
+                "id": "option-c",
+                "label": "3/5"
+            }
+        ],
+        "correctOptionId": "option-b",
+        "misconception": "Vale identificar o total de partes e quantas foram consideradas."
+    },
+    {
+        "id": "fraction-09",
+        "prompt": "A fração 4/4 representa qual quantidade?",
+        "group": "fraction-concepts",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "Metade do inteiro"
+            },
+            {
+                "id": "option-b",
+                "label": "Quatro inteiros"
+            },
+            {
+                "id": "option-c",
+                "label": "Um inteiro"
+            }
+        ],
+        "correctOptionId": "option-c",
+        "misconception": "Quando todas as partes iguais são consideradas, temos um inteiro."
+    },
+    {
+        "id": "fraction-10",
+        "prompt": "Qual fração indica cinco partes de um total de sete partes iguais?",
+        "group": "fraction-concepts",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "5/7"
+            },
+            {
+                "id": "option-b",
+                "label": "7/5"
+            },
+            {
+                "id": "option-c",
+                "label": "5/2"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Pode ser necessário praticar a leitura do numerador e denominador."
+    },
+    {
+        "id": "fraction-11",
+        "prompt": "Quanto é 1/6 + 2/6?",
+        "group": "fraction-operations",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "3/6"
+            },
+            {
+                "id": "option-b",
+                "label": "3/12"
+            },
+            {
+                "id": "option-c",
+                "label": "2/6"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Com denominadores iguais, somamos numeradores e mantemos o denominador."
+    },
+    {
+        "id": "fraction-12",
+        "prompt": "Quanto é 3/8 + 2/8?",
+        "group": "fraction-operations",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "5/16"
+            },
+            {
+                "id": "option-b",
+                "label": "5/8"
+            },
+            {
+                "id": "option-c",
+                "label": "6/8"
+            }
+        ],
+        "correctOptionId": "option-b",
+        "misconception": "Com denominadores iguais, somamos numeradores e mantemos o denominador."
+    },
+    {
+        "id": "fraction-13",
+        "prompt": "Quanto é 4/5 − 1/5?",
+        "group": "fraction-operations",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "3/10"
+            },
+            {
+                "id": "option-b",
+                "label": "4/5"
+            },
+            {
+                "id": "option-c",
+                "label": "3/5"
+            }
+        ],
+        "correctOptionId": "option-c",
+        "misconception": "Com denominadores iguais, subtraímos numeradores e mantemos o denominador."
+    },
+    {
+        "id": "fraction-14",
+        "prompt": "Quanto é 1/2 + 1/4?",
+        "group": "fraction-operations",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "3/4"
+            },
+            {
+                "id": "option-b",
+                "label": "2/6"
+            },
+            {
+                "id": "option-c",
+                "label": "2/4"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Pode ser necessário transformar as frações em partes do mesmo tamanho."
+    },
+    {
+        "id": "fraction-15",
+        "prompt": "Quanto é 1/3 + 1/6?",
+        "group": "fraction-operations",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "2/9"
+            },
+            {
+                "id": "option-b",
+                "label": "1/2"
+            },
+            {
+                "id": "option-c",
+                "label": "2/6"
+            }
+        ],
+        "correctOptionId": "option-b",
+        "misconception": "Pode ajudar encontrar um denominador comum antes de somar."
+    },
+    {
+        "id": "fraction-16",
+        "prompt": "Quanto é 2/3 + 1/3?",
+        "group": "fraction-operations",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "3/6"
+            },
+            {
+                "id": "option-b",
+                "label": "2/3"
+            },
+            {
+                "id": "option-c",
+                "label": "1 inteiro"
+            }
+        ],
+        "correctOptionId": "option-c",
+        "misconception": "Com denominadores iguais, a soma pode formar um inteiro."
+    },
+    {
+        "id": "fraction-17",
+        "prompt": "Quanto é 2/4 + 1/4?",
+        "group": "fraction-operations",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "3/4"
+            },
+            {
+                "id": "option-b",
+                "label": "3/8"
+            },
+            {
+                "id": "option-c",
+                "label": "2/4"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Com denominadores iguais, somamos os numeradores e mantemos o denominador."
+    },
+    {
+        "id": "fraction-18",
+        "prompt": "Quanto é 3/4 − 1/2?",
+        "group": "fraction-operations",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "2/2"
+            },
+            {
+                "id": "option-b",
+                "label": "2/4"
+            },
+            {
+                "id": "option-c",
+                "label": "1/4"
+            }
+        ],
+        "correctOptionId": "option-c",
+        "misconception": "Pode ser necessário reescrever 1/2 como 2/4 antes de subtrair."
+    },
+    {
+        "id": "fraction-19",
+        "prompt": "Quanto é 1/5 + 1/2?",
+        "group": "fraction-operations",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "2/7"
+            },
+            {
+                "id": "option-b",
+                "label": "7/10"
+            },
+            {
+                "id": "option-c",
+                "label": "2/10"
+            }
+        ],
+        "correctOptionId": "option-b",
+        "misconception": "Denominadores diferentes precisam ser representados em partes compatíveis."
+    },
+    {
+        "id": "fraction-20",
+        "prompt": "Quanto é 5/6 − 1/3?",
+        "group": "fraction-operations",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "1/2"
+            },
+            {
+                "id": "option-b",
+                "label": "4/3"
+            },
+            {
+                "id": "option-c",
+                "label": "4/6"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Pode ajudar transformar 1/3 em uma fração equivalente com denominador 6."
+    },
+    {
+        "id": "fraction-21",
+        "prompt": "Rafa comeu 2/8 de uma pizza e depois mais 3/8. Que parte comeu ao todo?",
+        "group": "problem-interpretation",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "5/16"
+            },
+            {
+                "id": "option-b",
+                "label": "5/8"
+            },
+            {
+                "id": "option-c",
+                "label": "3/8"
+            }
+        ],
+        "correctOptionId": "option-b",
+        "misconception": "Vale identificar que as partes consumidas devem ser somadas."
+    },
+    {
+        "id": "fraction-22",
+        "prompt": "Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?",
+        "group": "problem-interpretation",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "4 biscoitos"
+            },
+            {
+                "id": "option-b",
+                "label": "3 biscoitos"
+            },
+            {
+                "id": "option-c",
+                "label": "9 biscoitos"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Pode ajudar dividir a quantidade em três grupos iguais."
+    },
+    {
+        "id": "fraction-23",
+        "prompt": "Uma garrafa tinha 3/4 de litro. Foram usados 1/4 de litro. Quanto sobrou?",
+        "group": "problem-interpretation",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "4/4 de litro"
+            },
+            {
+                "id": "option-b",
+                "label": "2/8 de litro"
+            },
+            {
+                "id": "option-c",
+                "label": "1/2 litro"
+            }
+        ],
+        "correctOptionId": "option-c",
+        "misconception": "Vale relacionar “foram usados” a uma subtração."
+    },
+    {
+        "id": "fraction-24",
+        "prompt": "Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?",
+        "group": "problem-interpretation",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "1/4 da trilha"
+            },
+            {
+                "id": "option-b",
+                "label": "3/4 da trilha"
+            },
+            {
+                "id": "option-c",
+                "label": "2/4 da trilha"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Pode ajudar representar as partes descritas antes de calcular o restante."
+    },
+    {
+        "id": "fraction-25",
+        "prompt": "De 5 partes iguais de uma bandeira, 2 são vermelhas. Que fração não é vermelha?",
+        "group": "problem-interpretation",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "2/5"
+            },
+            {
+                "id": "option-b",
+                "label": "3/5"
+            },
+            {
+                "id": "option-c",
+                "label": "5/2"
+            }
+        ],
+        "correctOptionId": "option-b",
+        "misconception": "Vale encontrar quantas partes não foram descritas como vermelhas."
+    },
+    {
+        "id": "fraction-26",
+        "prompt": "Em uma turma de 20 alunos, 1/4 faltou. Quantos alunos faltaram?",
+        "group": "problem-interpretation",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "5 alunos"
+            },
+            {
+                "id": "option-b",
+                "label": "4 alunos"
+            },
+            {
+                "id": "option-c",
+                "label": "15 alunos"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Pode ajudar dividir os alunos em quatro grupos iguais."
+    },
+    {
+        "id": "fraction-27",
+        "prompt": "Uma fita tinha 1 metro. Foram usados 3/8 de metro. Que fração restou?",
+        "group": "problem-interpretation",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "3/8"
+            },
+            {
+                "id": "option-b",
+                "label": "1/8"
+            },
+            {
+                "id": "option-c",
+                "label": "5/8"
+            }
+        ],
+        "correctOptionId": "option-c",
+        "misconception": "Vale reconhecer que o restante é o inteiro menos a parte usada."
+    },
+    {
+        "id": "fraction-28",
+        "prompt": "Leo bebeu 2/3 de uma garrafa. Que fração falta beber para terminar?",
+        "group": "problem-interpretation",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "2/3"
+            },
+            {
+                "id": "option-b",
+                "label": "1/3"
+            },
+            {
+                "id": "option-c",
+                "label": "3/3"
+            }
+        ],
+        "correctOptionId": "option-b",
+        "misconception": "Pode ajudar pensar no inteiro como 3/3 e calcular o que falta."
+    },
+    {
+        "id": "fraction-29",
+        "prompt": "Uma cesta tem 12 frutas. Três quartos são maçãs. Quantas maçãs há?",
+        "group": "problem-interpretation",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "9 maçãs"
+            },
+            {
+                "id": "option-b",
+                "label": "3 maçãs"
+            },
+            {
+                "id": "option-c",
+                "label": "4 maçãs"
+            }
+        ],
+        "correctOptionId": "option-a",
+        "misconception": "Pode ajudar dividir as frutas em quatro grupos e considerar três."
+    },
+    {
+        "id": "fraction-30",
+        "prompt": "Uma receita usa metade de 18 xícaras de farinha. Quantas xícaras são necessárias?",
+        "group": "problem-interpretation",
+        "options": [
+            {
+                "id": "option-a",
+                "label": "6 xícaras"
+            },
+            {
+                "id": "option-b",
+                "label": "18 xícaras"
+            },
+            {
+                "id": "option-c",
+                "label": "9 xícaras"
+            }
+        ],
+        "correctOptionId": "option-c",
+        "misconception": "Vale interpretar metade como dividir a quantidade em dois grupos iguais."
+    }
+]
