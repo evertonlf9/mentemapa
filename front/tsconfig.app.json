@@ -18,6 +18,8 @@
 
     /* Linting */
     "noUnusedLocals": true,
+    "strict": true,
+    "noImplicitAny": true,
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
