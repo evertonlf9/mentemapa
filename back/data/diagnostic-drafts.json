@@ -1,0 +1,106 @@
+[
+  {
+    "sessionId": "190b083b-155f-46fa-9811-9098c86a20b3",
+    "studentName": "everton ferreira",
+    "topic": "fractions",
+    "questionIds": [
+      "fraction-17",
+      "fraction-22",
+      "fraction-25",
+      "fraction-09",
+      "fraction-10",
+      "fraction-14"
+    ],
+    "answers": [
+      {
+        "questionId": "fraction-17",
+        "optionId": "option-b",
+        "reasoningId": "reasoning-visual"
+      }
+    ],
+    "updatedAt": "2026-12-18T01:29:30.817Z"
+  },
+  {
+    "sessionId": "0fc3c16d-d0fb-488f-b9a8-f0bd1bfb7c68",
+    "studentName": "everton ferreira",
+    "topic": "fractions",
+    "questionIds": [
+      "fraction-15",
+      "fraction-27",
+      "fraction-16",
+      "fraction-06",
+      "fraction-07",
+      "fraction-22"
+    ],
+    "answers": [
+      {
+        "questionId": "fraction-15",
+        "optionId": "option-b",
+        "reasoningId": "reasoning-rule"
+      }
+    ],
+    "updatedAt": "2026-12-18T01:29:44.559Z"
+  },
+  {
+    "sessionId": "02bfebd6-a0bc-4a37-ba8c-250fb86c5fd6",
+    "studentName": "everton ferreira",
+    "topic": "fractions",
+    "questionIds": [
+      "fraction-03",
+      "fraction-08",
+      "fraction-30",
+      "fraction-23",
+      "fraction-12",
+      "fraction-14"
+    ],
+    "answers": [
+      {
+        "questionId": "fraction-03",
+        "optionId": "option-a",
+        "reasoningId": "reasoning-context"
+      },
+      {
+        "questionId": "fraction-08",
+        "optionId": "option-c",
+        "reasoningId": "reasoning-estimate"
+      },
+      {
+        "questionId": "fraction-30",
+        "optionId": "option-b",
+        "reasoningId": "reasoning-rule"
+      },
+      {
+        "questionId": "fraction-23",
+        "optionId": "option-c",
+        "reasoningId": "reasoning-unsure"
+      },
+      {
+        "questionId": "fraction-12",
+        "optionId": "option-b",
+        "reasoningId": "reasoning-context"
+      }
+    ],
+    "updatedAt": "2026-12-18T01:40:22.834Z"
+  },
+  {
+    "sessionId": "a7c0e073-5d19-4dec-adbf-cbaeddb50277",
+    "studentName": "everton ferreira",
+    "topic": "fractions",
+    "questionIds": [
+      "fraction-17",
+      "fraction-01",
+      "fraction-20",
+      "fraction-25",
+      "fraction-07",
+      "fraction-26"
+    ],
+    "answers": [
+      {
+        "questionId": "fraction-17",
+        "optionId": "option-a",
+        "reasoningId": "reasoning-visual"
+      }
+    ],
+    "updatedAt": "2026-12-18T01:40:55.122Z"
+  }
+]

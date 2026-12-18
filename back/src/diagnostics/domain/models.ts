@@ -12,6 +12,15 @@ export type Question = QuestionDto & {
 };
 export type DiagnosticRecord = DiagnosticResultDto;
 
+export type DiagnosticDraft = {
+  sessionId: string;
+  studentName: string;
+  topic: 'fractions';
+  questionIds: string[];
+  answers: DiagnosticAnswer[];
+  updatedAt: string;
+};
+
 export const questionGroups: { id: QuestionGroup; title: string }[] = [
   { id: 'fraction-concepts', title: 'Compreensão de frações' },
   { id: 'fraction-operations', title: 'Operações com frações' },

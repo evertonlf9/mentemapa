@@ -16,6 +16,7 @@ import {
   questionGroups,
   reasoningOptions,
   type DiagnosticAnswer,
+  type DiagnosticDraft,
   type Question,
 } from '../domain/models.js';
 import type { DiagnosticRepository } from '../domain/ports/diagnostic-repository.js';
@@ -46,6 +47,52 @@ export class DiagnosticsService {
         }) => question,
       ),
     };
+  }
+
+  saveDraft(input: {
+    sessionId: string;
+    studentName: string;
+    answer: DiagnosticAnswer;
+    questionIds: string[];
+  }): DiagnosticDraft {
+    if (
+      input.questionIds.length !== 6 ||
+      !input.questionIds.includes(input.answer.questionId)
+    )
+      throw new InvalidDiagnosticError(
+        'A questão não pertence a este diagnóstico.',
+      );
+    this.validateAnswer(input.answer, this.questions.findAll());
+    const previous = this.diagnostics.findDraftById(input.sessionId);
+    const answers = [
+      ...(previous?.answers ?? []).filter(
+        (item) => item.questionId !== input.answer.questionId,
+      ),
+      input.answer,
+    ];
+    const draft: DiagnosticDraft = {
+      sessionId: input.sessionId,
+      studentName: input.studentName,
+      topic: 'fractions',
+      questionIds: input.questionIds,
+      answers,
+      updatedAt: new Date().toISOString(),
+    };
+    this.diagnostics.saveDraft(draft);
+    return draft;
+  }
+
+  getDraft(sessionId: string) {
+    const draft = this.diagnostics.findDraftById(sessionId);
+    if (!draft) return undefined;
+    const bank = this.questions.findAll();
+    const questions = draft.questionIds.map((id) => {
+      const question = bank.find((item) => item.id === id);
+      if (!question) throw new InvalidDiagnosticError('As questões deste rascunho não estão mais disponíveis.');
+      const { correctOptionId: _answerKey, misconception: _misconception, ...publicQuestion } = question;
+      return publicQuestion;
+    });
+    return { ...draft, questions };
   }
 
   create(submission: {

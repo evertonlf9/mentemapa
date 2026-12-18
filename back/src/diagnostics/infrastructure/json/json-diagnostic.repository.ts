@@ -8,7 +8,7 @@ import {
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
-import type { DiagnosticRecord } from '../../domain/models.js';
+import type { DiagnosticDraft, DiagnosticRecord } from '../../domain/models.js';
 import type { DiagnosticRepository } from '../../domain/ports/diagnostic-repository.js';
 
 const levelSchema = z.enum(['needs-attention', 'developing', 'strong']);
@@ -51,6 +51,7 @@ const dataDirectory = resolve(
   '../../../../data',
 );
 const historyPath = resolve(dataDirectory, 'diagnostics.json');
+const draftsPath = resolve(dataDirectory, 'diagnostic-drafts.json');
 
 function loadRecords(): Map<string, DiagnosticRecord> {
   if (!existsSync(historyPath)) return new Map();
@@ -63,8 +64,33 @@ function loadRecords(): Map<string, DiagnosticRecord> {
   return new Map(records.map((record) => [record.id, record]));
 }
 
+function loadDrafts(): Map<string, DiagnosticDraft> {
+  if (!existsSync(draftsPath)) return new Map();
+  const schema = z.array(
+    z.object({
+      sessionId: z.string().uuid(),
+      studentName: z.string(),
+      topic: z.literal('fractions'),
+      questionIds: z.array(z.string()),
+      answers: z.array(
+        z.object({
+          questionId: z.string(),
+          optionId: z.string(),
+          reasoningId: z.string(),
+        }),
+      ),
+      updatedAt: z.string(),
+    }),
+  );
+  const drafts = schema.parse(
+    JSON.parse(readFileSync(draftsPath, 'utf8')),
+  ) as DiagnosticDraft[];
+  return new Map(drafts.map((draft) => [draft.sessionId, draft]));
+}
+
 export class JsonDiagnosticRepository implements DiagnosticRepository {
   private readonly records = loadRecords();
+  private readonly drafts = loadDrafts();
 
   findAll(): DiagnosticRecord[] {
     return [...this.records.values()];
@@ -83,5 +109,21 @@ export class JsonDiagnosticRepository implements DiagnosticRepository {
       'utf8',
     );
     renameSync(temporaryPath, historyPath);
+  }
+
+  findDraftById(id: string): DiagnosticDraft | undefined {
+    return this.drafts.get(id);
+  }
+
+  saveDraft(draft: DiagnosticDraft): void {
+    this.drafts.set(draft.sessionId, draft);
+    mkdirSync(dataDirectory, { recursive: true });
+    const temporaryPath = draftsPath + '.tmp';
+    writeFileSync(
+      temporaryPath,
+      JSON.stringify([...this.drafts.values()], null, 2) + '\n',
+      'utf8',
+    );
+    renameSync(temporaryPath, draftsPath);
   }
 }
