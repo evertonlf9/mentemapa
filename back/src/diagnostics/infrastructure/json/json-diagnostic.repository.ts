@@ -46,10 +46,14 @@ const diagnosticSchema = z.object({
   difficulties: z.array(z.object({ title: z.string(), evidence: z.string() })),
   recommendations: z.array(recommendationSchema),
 });
-const dataDirectory = resolve(
+const defaultDataDirectory = resolve(
   dirname(fileURLToPath(import.meta.url)),
   '../../../../data',
 );
+
+const dataDirectory = process.env.MENTEMAPA_DATA_DIR
+  ? resolve(process.env.MENTEMAPA_DATA_DIR)
+  : defaultDataDirectory;
 const historyPath = resolve(dataDirectory, 'diagnostics.json');
 const draftsPath = resolve(dataDirectory, 'diagnostic-drafts.json');
 
