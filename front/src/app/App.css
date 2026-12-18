@@ -453,6 +453,7 @@ footer {
   outline: 3px solid #925500;
   outline-offset: 3px;
 }
+
 button:focus-visible,
 a:focus-visible,
 input:focus-visible,
@@ -460,6 +461,16 @@ select:focus-visible {
   outline: 3px solid #925500;
   outline-offset: 3px;
 }
+
+.reading-mode main h1:focus,
+.reading-mode main h2:focus,
+.reading-mode main h3:focus,
+.reading-mode [data-reading-focus]:focus {
+  outline: 3px solid #925500;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
 @media (max-width: 700px) {
   .topbar {
     height: auto;

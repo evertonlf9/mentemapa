@@ -16,7 +16,10 @@
         "build:shared": "node front/node_modules/typescript/bin/tsc -p packages/shared/tsconfig.json",
         "build": "npm run build:shared && npm run build:frontend && npm run build:backend",
         "typecheck": "npm run build",
-        "test:backend": "npm run test --workspace=backend",
+        "test": "npm run test:backend && npm run test:frontend",
+        "test:backend": "npm run test --workspace=backend && npm run test:e2e --workspace=backend",
+        "test:frontend": "npm run test --workspace=frontend",
+        "lint": "npm run lint --workspace=frontend && npm run lint --workspace=backend",
         "test:e2e": "playwright test",
         "test:e2e:ui": "playwright test --ui"
     },

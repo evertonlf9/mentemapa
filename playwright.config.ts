@@ -1,9 +1,12 @@
 import { defineConfig, devices } from "@playwright/test";
+import { tmpdir } from "node:os";
+import { resolve } from "node:path";
 
 export default defineConfig({
   testDir: "./e2e",
 
-  fullyParallel: true,
+  fullyParallel: false,
+  workers: 1,
 
   reporter: "list",
 
@@ -23,15 +26,12 @@ export default defineConfig({
 
   webServer: [
     {
-      command: "npm run dev:backend",
+      command: "node scripts/e2e-services.mjs",
       url: "http://localhost:3000/api/health",
-      reuseExistingServer: !process.env.CI,
-      timeout: 120_000,
-    },
-    {
-      command: "npm run dev:frontend",
-      url: "http://localhost:5173",
-      reuseExistingServer: !process.env.CI,
+      reuseExistingServer: false,
+      env: {
+        MENTEMAPA_DATA_DIR: resolve(tmpdir(), `mentemapa-e2e-${process.pid}`),
+      },
       timeout: 120_000,
     },
   ],
