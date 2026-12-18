@@ -10,6 +10,7 @@ test("estudante completa o diagnóstico em etapas e abre seu mapa", async ({
   await expect(
     page.getByRole("heading", { name: /Vamos entender seu raciocínio/i }),
   ).toBeVisible();
+  await expect(page.getByText("Questão 1 de 6")).toBeVisible();
 
   for (let index = 0; index < 6; index += 1) {
     const question = page.locator("fieldset.question-card");
@@ -17,7 +18,10 @@ test("estudante completa o diagnóstico em etapas e abre seu mapa", async ({
     await question
       .getByLabel("Como você chegou a essa resposta?")
       .selectOption({ index: 1 });
-    if (index < 5) await page.getByRole("button", { name: /Próxima/i }).click();
+    if (index < 5) {
+      await page.getByRole("button", { name: /Próxima/i }).click();
+      await expect(page.getByText(`Questão ${index + 2} de 6`)).toBeVisible();
+    }
     else await page.getByRole("button", { name: /Ver meu mapa/i }).click();
   }
 
@@ -29,6 +33,15 @@ test("estudante completa o diagnóstico em etapas e abre seu mapa", async ({
   await expect(
     page.getByRole("heading", { name: "Sua próxima atividade" }),
   ).toBeVisible();
+  await expect(page.getByText(/baseada em seis questões/)).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Habilidades observadas" })).toBeVisible();
+  await expect(page.getByRole("progressbar")).toHaveCount(3);
+  const resultUrl = page.url();
+  await page.reload();
+  await expect(page).toHaveURL(resultUrl);
+  await expect(page.getByRole("heading", { name: /Um começo para seguir aprendendo, Ana/i })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Habilidades observadas" })).toBeVisible();
+  await expect(page.getByRole("progressbar")).toHaveCount(3);
 });
 
 test("filtros do histórico são representados pela URL e sobrevivem à recarga", async ({

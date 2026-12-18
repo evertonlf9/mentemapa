@@ -23,6 +23,8 @@ describe('analyzeLearning', () => {
     const result = analyzeLearning({ id: 'diagnostic-2', createdAt: '2026-01-01T00:00:00.000Z', studentName: 'Bia', answers: incorrectAnswers, questions });
     expect(result.overall.correct).toBe(5);
     expect(result.difficulties[0]?.evidence).toContain('Outra resposta');
-    expect(result.difficulties[0]?.evidence).toContain('Fiz um desenho.');
+    expect(result.difficulties[0]?.evidence).toContain(
+      'Fiz um desenho ou imaginei as partes.',
+    );
   });
 });
