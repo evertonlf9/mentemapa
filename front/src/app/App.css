@@ -59,6 +59,29 @@ body {
   font-weight: 700;
   text-decoration: none;
 }
+.topbar nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.reading-mode-toggle {
+  padding: 8px 12px;
+  border: 1px solid var(--green);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--green);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.reading-mode-toggle[aria-pressed="true"] {
+  background: var(--mint);
+}
+.keyboard-hint {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
 .page {
   width: min(100% - 40px, 1000px);
   margin: 54px auto 80px;
@@ -342,6 +365,33 @@ footer {
   border-radius: 10px;
   color: var(--green);
 }
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgb(24 51 48 / 55%);
+}
+.confirm-dialog {
+  width: min(100%, 480px);
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper);
+  box-shadow: 0 18px 60px rgb(24 51 48 / 24%);
+}
+.confirm-dialog h2 {
+  margin: 0 0 10px;
+  font:
+    700 22px Manrope,
+    sans-serif;
+}
+.confirm-dialog p {
+  color: var(--muted);
+  line-height: 1.6;
+}
 .recommendation {
   margin: 14px 0;
   padding: 22px;
@@ -400,20 +450,29 @@ footer {
   color: var(--green);
 }
 :focus-visible {
-  outline: 3px solid #e19b32;
+  outline: 3px solid #925500;
   outline-offset: 3px;
 }
 button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 3px solid #e19b32;
+  outline: 3px solid #925500;
   outline-offset: 3px;
 }
 @media (max-width: 700px) {
   .topbar {
-    height: 66px;
-    padding: 0 20px;
+    height: auto;
+    min-height: 66px;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+  }
+  .topbar nav {
+    gap: 8px;
+  }
+  .reading-mode-toggle {
+    padding: 7px 8px;
+    font-size: 12px;
   }
   .home {
     grid-template-columns: 1fr;
@@ -522,8 +581,10 @@ select:focus-visible {
   font-size: 14px;
   font-weight: 700;
 }
-.question-card legend:focus {
-  outline: none;
+.question-card legend:focus-visible {
+  outline: 3px solid #925500;
+  outline-offset: 5px;
+  border-radius: 4px;
 }
 .question-progress + .progress {
   margin-bottom: 18px;

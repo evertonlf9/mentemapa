@@ -11,7 +11,7 @@ function RouteFocusManager() {
   const { pathname } = useLocation();
   useEffect(() => {
     document
-      .querySelector<HTMLElement>("main h1")
+      .querySelector<HTMLElement>("main h1, main [data-route-focus]")
       ?.focus({ preventScroll: true });
   }, [pathname]);
   return null;
