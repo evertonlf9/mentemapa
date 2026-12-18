@@ -1,6 +1,7 @@
 import type {
   DiagnosticResultDto,
   DiagnosticSubmission,
+  DiagnosticDraftAnswer,
   PaginatedDiagnosticsDto,
   QuestionDto,
   RecommendationDto,
@@ -46,6 +47,20 @@ export const apiClient = {
       method: "POST",
       body: JSON.stringify(submission),
     }),
+  saveDiagnosticAnswer: (draft: DiagnosticDraftAnswer, fail = false) =>
+    request<{ sessionId: string; answers: DiagnosticDraftAnswer["answer"][] }>(
+      "/diagnostics/drafts/answers",
+      {
+        method: "POST",
+        headers: fail ? { "X-Demo-Failure": "true" } : {},
+        body: JSON.stringify(draft),
+      },
+    ),
+  getDiagnosticDraft: (sessionId: string, signal?: AbortSignal) =>
+    request<{ sessionId: string; studentName?: string; questionIds?: string[]; answers: DiagnosticDraftAnswer["answer"][]; questions?: QuestionDto[] }>(
+      "/diagnostics/drafts/" + sessionId,
+      { signal },
+    ),
   getDiagnostic: (id: string, signal?: AbortSignal) =>
     request<DiagnosticResultDto>("/diagnostics/" + id, { signal }),
   listDiagnostics: (query: string, signal?: AbortSignal) =>

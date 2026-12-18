@@ -21,6 +21,22 @@ type FormInput = {
   studentName: string;
   answers: { questionId: string; optionId: string; reasoningId: string }[];
 };
+type CachedSession = {
+  sessionId: string;
+  questions: QuestionDto[];
+  answers: FormInput["answers"];
+  step: number;
+};
+const sessionCacheKey = "mentemapa-diagnostic-session";
+
+function readCachedSession(): CachedSession | null {
+  try {
+    const raw = window.localStorage.getItem(sessionCacheKey);
+    return raw ? (JSON.parse(raw) as CachedSession) : null;
+  } catch {
+    return null;
+  }
+}
 
 export function DiagnosticPage() {
   const [questions, setQuestions] = useState<QuestionDto[]>([]);
@@ -28,6 +44,12 @@ export function DiagnosticPage() {
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
   const [submitError, setSubmitError] = useState("");
+  const [savingAnswer, setSavingAnswer] = useState(false);
+  const [answerSaveError, setAnswerSaveError] = useState("");
+  const [failNextAnswerSave, setFailNextAnswerSave] = useState(false);
+  const sessionIdRef = useRef(
+    readCachedSession()?.sessionId ?? crypto.randomUUID(),
+  );
   const [showExitDialog, setShowExitDialog] = useState(false);
   const exitLinkRef = useRef<HTMLAnchorElement>(null);
   const stayButtonRef = useRef<HTMLButtonElement>(null);
@@ -60,18 +82,48 @@ export function DiagnosticPage() {
       return;
     }
     try {
-      const response = await apiClient.getQuestions(signal);
+      const cached = readCachedSession();
+      sessionIdRef.current = cached?.sessionId ?? sessionIdRef.current;
+      const draft = await apiClient.getDiagnosticDraft(
+        sessionIdRef.current,
+        signal,
+      );
       if (signal?.aborted) return;
-      setQuestions(response.questions);
+      const questionList =
+        draft.questions ??
+        cached?.questions ??
+        (await apiClient.getQuestions(signal)).questions;
+      if (signal?.aborted) return;
+      const answers = questionList.map(
+        (question) =>
+          cached?.answers.find((answer) => answer.questionId === question.id) ??
+          draft.answers.find((answer) => answer.questionId === question.id) ?? {
+            questionId: question.id,
+            optionId: "",
+            reasoningId: "",
+          },
+      );
+      setQuestions(questionList);
+      setStep(
+        Math.min(
+          Math.max(cached?.step ?? draft.answers.length, 0),
+          questionList.length - 1,
+        ),
+      );
       reset({
         topic: "fractions",
         studentName: parsedName.data,
-        answers: response.questions.map((question) => ({
-          questionId: question.id,
-          optionId: "",
-          reasoningId: "",
-        })),
+        answers,
       });
+      window.localStorage.setItem(
+        sessionCacheKey,
+        JSON.stringify({
+          sessionId: sessionIdRef.current,
+          questions: questionList,
+          answers,
+          step: cached?.step ?? draft.answers.length,
+        } satisfies CachedSession),
+      );
     } catch (problem) {
       if (!signal?.aborted)
         setLoadError(
@@ -94,6 +146,19 @@ export function DiagnosticPage() {
       titleRef.current?.focus();
     }
   }, [loading, loadError, questions.length]);
+  const currentAnswers = watch("answers");
+  useEffect(() => {
+    if (questions.length)
+      window.localStorage.setItem(
+        sessionCacheKey,
+        JSON.stringify({
+          sessionId: sessionIdRef.current,
+          questions,
+          answers: currentAnswers,
+          step,
+        } satisfies CachedSession),
+      );
+  }, [questions, currentAnswers, step]);
   function confirmExit(event: MouseEvent<HTMLAnchorElement>) {
     const unfinished = getValues("answers").some(
       (answer) => answer.optionId || answer.reasoningId,
@@ -131,6 +196,45 @@ export function DiagnosticPage() {
     clearErrors(path);
   }
 
+  async function saveCurrentAnswerAndContinue() {
+    if (!validateAnswer() || savingAnswer) return;
+    setSavingAnswer(true);
+    setAnswerSaveError("");
+    try {
+      await apiClient.saveDiagnosticAnswer(
+        {
+          sessionId: sessionIdRef.current,
+          studentName: getValues("studentName"),
+          topic: "fractions",
+          answer: getValues(("answers." + step) as "answers.0"),
+          questionIds: questions.map((item) => item.id),
+        },
+        failNextAnswerSave,
+      );
+      setFailNextAnswerSave(false);
+      const nextStep = step + 1;
+      window.localStorage.setItem(
+        sessionCacheKey,
+        JSON.stringify({
+          sessionId: sessionIdRef.current,
+          questions,
+          answers: getValues("answers"),
+          step: nextStep,
+        } satisfies CachedSession),
+      );
+      setStep(nextStep);
+    } catch (problem) {
+      setFailNextAnswerSave(false);
+      setAnswerSaveError(
+        problem instanceof Error
+          ? problem.message
+          : "Não foi possível salvar. Tente novamente.",
+      );
+    } finally {
+      setSavingAnswer(false);
+    }
+  }
+
   async function submit(values: DiagnosticSubmission) {
     setSubmitError("");
     try {
@@ -138,6 +242,7 @@ export function DiagnosticPage() {
         ...values,
         studentName: values.studentName.trim(),
       });
+      window.localStorage.removeItem(sessionCacheKey);
       navigate("/resultado/" + result.id);
     } catch (problem) {
       setSubmitError(
@@ -245,6 +350,24 @@ export function DiagnosticPage() {
             onOptionChange={(value) => setAnswer("optionId", value)}
             onReasoningChange={(value) => setAnswer("reasoningId", value)}
           />
+          {import.meta.env.DEV && (
+            <label className="demo-failure">
+              <input
+                type="checkbox"
+                checked={failNextAnswerSave}
+                disabled={savingAnswer}
+                onChange={(event) =>
+                  setFailNextAnswerSave(event.target.checked)
+                }
+              />
+              Simular falha ao salvar esta resposta
+            </label>
+          )}
+          {answerSaveError && (
+            <p className="alert" role="alert">
+              {answerSaveError}
+            </p>
+          )}
           {submitError && (
             <p className="alert" role="alert" tabIndex={-1}>
               {submitError}
@@ -266,11 +389,10 @@ export function DiagnosticPage() {
               <button
                 className="button primary"
                 type="button"
-                onClick={() => {
-                  if (validateAnswer()) setStep((value) => value + 1);
-                }}
+                disabled={savingAnswer}
+                onClick={() => void saveCurrentAnswerAndContinue()}
               >
-                Próxima →
+                {savingAnswer ? "Salvando…" : "Próxima →"}
               </button>
             ) : (
               <button
@@ -283,7 +405,7 @@ export function DiagnosticPage() {
             )}
           </div>
         </form>
-        
+
         {showExitDialog && (
           <div className="dialog-backdrop">
             <section

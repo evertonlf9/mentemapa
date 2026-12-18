@@ -16,11 +16,27 @@ describe('AppController (e2e)', () => {
     await app.init();
   });
 
-  it('/ (GET)', () => {
+  it('/api/health (GET)', () => {
     return request(app.getHttpServer())
-      .get('/')
+      .get('/api/health')
       .expect(200)
-      .expect('Hello World!');
+      .expect({ status: 'ok' });
+  });
+
+  it('/api/questions (GET) does not expose answer keys', () => {
+    return request(app.getHttpServer())
+      .get('/api/questions?topic=fractions')
+      .expect(200)
+      .expect((response) => {
+        expect(response.body.questions).toHaveLength(6);
+        for (const question of response.body.questions as Record<
+          string,
+          unknown
+        >[]) {
+          expect(question).not.toHaveProperty('correctOptionId');
+          expect(question).not.toHaveProperty('misconception');
+        }
+      });
   });
 
   afterEach(async () => {
