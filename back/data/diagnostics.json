@@ -1,0 +1,3992 @@
+[
+  {
+    "id": "7428f9cf-3a9b-41e9-8139-fc70dd02b46a",
+    "createdAt": "2026-12-18T01:07:55.134Z",
+    "studentName": "everton ferreira",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Na fração 3/5, o que representa o número 3?”: Pode haver confusão entre numerador e denominador. Resposta escolhida: “O tamanho do inteiro”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “A fração 4/4 representa qual quantidade?”: Quando todas as partes iguais são consideradas, temos um inteiro. Resposta escolhida: “Quatro inteiros”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 3/8 + 2/8?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “6/8”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma cesta tem 12 frutas. Três quartos são maçãs. Quantas maçãs há?”: Pode ajudar dividir as frutas em quatro grupos e considerar três. Resposta escolhida: “4 maçãs”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Em uma turma de 20 alunos, 1/4 faltou. Quantos alunos faltaram?”: Pode ajudar dividir os alunos em quatro grupos iguais. Resposta escolhida: “4 alunos”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending",
+        "updatedAt": "2026-12-18T01:09:14.236Z"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "1a701c38-17fc-4dc8-a0ce-015603ce9468",
+    "createdAt": "2026-12-18T22:20:26.394Z",
+    "studentName": "FiltroE2E1797632426350 Ana",
+    "topic": "fractions",
+    "overall": {
+      "correct": 3,
+      "total": 6,
+      "percentage": 50,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma garrafa tinha 3/4 de litro. Foram usados 1/4 de litro. Quanto sobrou?”: Vale relacionar “foram usados” a uma subtração. Resposta escolhida: “4/4 de litro”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma figura foi dividida em 6 partes iguais e 2 foram pintadas. Qual fração está pintada?”: Pode haver troca entre as partes consideradas e o total de partes. Resposta escolhida: “6/2”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 3/8 + 2/8?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "ee4c0958-3763-4c40-9443-0e3eee41cea3",
+    "createdAt": "2026-12-18T22:20:26.412Z",
+    "studentName": "FiltroE2E1797632426350 Bia",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [
+      "Operações com frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “8/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Rafa comeu 2/8 de uma pizza e depois mais 3/8. Que parte comeu ao todo?”: Vale identificar que as partes consumidas devem ser somadas. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Na fração 3/5, o que representa o número 5?”: Pode haver confusão entre numerador e denominador. Resposta escolhida: “As partes pintadas”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “De 5 partes iguais de uma bandeira, 2 são vermelhas. Que fração não é vermelha?”: Vale encontrar quantas partes não foram descritas como vermelhas. Resposta escolhida: “2/5”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "9ad42504-6fa6-404c-a302-236f0830917c",
+    "createdAt": "2026-12-18T22:20:26.429Z",
+    "studentName": "FiltroE2E1797632426350 Caio",
+    "topic": "fractions",
+    "overall": {
+      "correct": 5,
+      "total": 6,
+      "percentage": 83,
+      "level": "strong"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões.",
+      "Interpretação de problemas: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 3/8 + 2/8?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "4a46e60b-8e95-4cdc-8f04-c9fe6711e4d2",
+    "createdAt": "2026-12-18T22:20:34.994Z",
+    "studentName": "Teclado 1797632434173",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma garrafa tinha 3/4 de litro. Foram usados 1/4 de litro. Quanto sobrou?”: Vale relacionar “foram usados” a uma subtração. Resposta escolhida: “4/4 de litro”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 3/8 + 2/8?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “A fração 4/4 representa qual quantidade?”: Quando todas as partes iguais são consideradas, temos um inteiro. Resposta escolhida: “Metade do inteiro”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/5 + 1/2?”: Denominadores diferentes precisam ser representados em partes compatíveis. Resposta escolhida: “2/7”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "98815f05-729b-48f1-8e67-00eab65182c7",
+    "createdAt": "2026-12-18T22:20:35.124Z",
+    "studentName": "E2E rollback 1797632435096",
+    "topic": "fractions",
+    "overall": {
+      "correct": 3,
+      "total": 6,
+      "percentage": 50,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Leo bebeu 2/3 de uma garrafa. Que fração falta beber para terminar?”: Pode ajudar pensar no inteiro como 3/3 e calcular o que falta. Resposta escolhida: “2/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “8/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 4/5 − 1/5?”: Com denominadores iguais, subtraímos numeradores e mantemos o denominador. Resposta escolhida: “3/10”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "e86d3c6b-422c-4e1c-b349-508b386d93ea",
+    "createdAt": "2026-12-18T22:21:36.514Z",
+    "studentName": "Ana",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 3/4 − 1/2?”: Pode ser necessário reescrever 1/2 como 2/4 antes de subtrair. Resposta escolhida: “2/2”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma figura foi dividida em 6 partes iguais e 2 foram pintadas. Qual fração está pintada?”: Pode haver troca entre as partes consideradas e o total de partes. Resposta escolhida: “6/2”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “De 5 partes iguais de uma bandeira, 2 são vermelhas. Que fração não é vermelha?”: Vale encontrar quantas partes não foram descritas como vermelhas. Resposta escolhida: “2/5”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 2/3 + 1/3?”: Com denominadores iguais, a soma pode formar um inteiro. Resposta escolhida: “3/6”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "93dd39ed-9806-446d-919e-28ee7f07d75f",
+    "createdAt": "2026-12-18T22:21:38.588Z",
+    "studentName": "FiltroE2E1797632498560 Ana",
+    "topic": "fractions",
+    "overall": {
+      "correct": 3,
+      "total": 6,
+      "percentage": 50,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 3/4 − 1/2?”: Pode ser necessário reescrever 1/2 como 2/4 antes de subtrair. Resposta escolhida: “2/2”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 3/8 + 2/8?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma fita tinha 1 metro. Foram usados 3/8 de metro. Que fração restou?”: Vale reconhecer que o restante é o inteiro menos a parte usada. Resposta escolhida: “3/8”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "bdf69b8e-7441-4eba-889a-bc4914f8d6f7",
+    "createdAt": "2026-12-18T22:21:38.603Z",
+    "studentName": "FiltroE2E1797632498560 Bia",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 2/3 + 1/3?”: Com denominadores iguais, a soma pode formar um inteiro. Resposta escolhida: “3/6”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “De 5 partes iguais de uma bandeira, 2 são vermelhas. Que fração não é vermelha?”: Vale encontrar quantas partes não foram descritas como vermelhas. Resposta escolhida: “2/5”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma garrafa tinha 3/4 de litro. Foram usados 1/4 de litro. Quanto sobrou?”: Vale relacionar “foram usados” a uma subtração. Resposta escolhida: “4/4 de litro”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 4/5 − 1/5?”: Com denominadores iguais, subtraímos numeradores e mantemos o denominador. Resposta escolhida: “3/10”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "e16bd156-75ee-4dd0-b22f-074ef786d757",
+    "createdAt": "2026-12-18T22:21:38.617Z",
+    "studentName": "FiltroE2E1797632498560 Caio",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Na fração 3/5, o que representa o número 5?”: Pode haver confusão entre numerador e denominador. Resposta escolhida: “As partes pintadas”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 4/5 − 1/5?”: Com denominadores iguais, subtraímos numeradores e mantemos o denominador. Resposta escolhida: “3/10”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/3 + 1/6?”: Pode ajudar encontrar um denominador comum antes de somar. Resposta escolhida: “2/9”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma receita usa metade de 18 xícaras de farinha. Quantas xícaras são necessárias?”: Vale interpretar metade como dividir a quantidade em dois grupos iguais. Resposta escolhida: “6 xícaras”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "e1b24d44-85a8-49b0-82ce-c891422bdc44",
+    "createdAt": "2026-12-18T22:21:47.638Z",
+    "studentName": "E2E rollback 1797632507609",
+    "topic": "fractions",
+    "overall": {
+      "correct": 4,
+      "total": 6,
+      "percentage": 67,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/3 + 1/6?”: Pode ajudar encontrar um denominador comum antes de somar. Resposta escolhida: “2/9”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Leo bebeu 2/3 de uma garrafa. Que fração falta beber para terminar?”: Pode ajudar pensar no inteiro como 3/3 e calcular o que falta. Resposta escolhida: “2/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "b4e2821f-506b-42a9-b417-4f0825b7911e",
+    "createdAt": "2026-12-18T22:24:02.916Z",
+    "studentName": "Teclado 1797632642076",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 4/5 − 1/5?”: Com denominadores iguais, subtraímos numeradores e mantemos o denominador. Resposta escolhida: “3/10”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/5 + 1/2?”: Denominadores diferentes precisam ser representados em partes compatíveis. Resposta escolhida: “2/7”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma fita tinha 1 metro. Foram usados 3/8 de metro. Que fração restou?”: Vale reconhecer que o restante é o inteiro menos a parte usada. Resposta escolhida: “3/8”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Rafa comeu 2/8 de uma pizza e depois mais 3/8. Que parte comeu ao todo?”: Vale identificar que as partes consumidas devem ser somadas. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "4a162851-4cc6-4e7a-84f3-034aaa11720d",
+    "createdAt": "2026-12-18T22:27:11.151Z",
+    "studentName": "Ana",
+    "topic": "fractions",
+    "overall": {
+      "correct": 4,
+      "total": 6,
+      "percentage": 67,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma garrafa tinha 3/4 de litro. Foram usados 1/4 de litro. Quanto sobrou?”: Vale relacionar “foram usados” a uma subtração. Resposta escolhida: “4/4 de litro”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/5 + 1/2?”: Denominadores diferentes precisam ser representados em partes compatíveis. Resposta escolhida: “2/7”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "eff0849c-3d51-447a-a1fd-952426774da5",
+    "createdAt": "2026-12-18T22:27:13.280Z",
+    "studentName": "FiltroE2E1797632833254 Ana",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 4/5 − 1/5?”: Com denominadores iguais, subtraímos numeradores e mantemos o denominador. Resposta escolhida: “3/10”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Leo bebeu 2/3 de uma garrafa. Que fração falta beber para terminar?”: Pode ajudar pensar no inteiro como 3/3 e calcular o que falta. Resposta escolhida: “2/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração equivale a 1/2?”: Pode ser necessário praticar frações equivalentes. Resposta escolhida: “1/4”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma receita usa metade de 18 xícaras de farinha. Quantas xícaras são necessárias?”: Vale interpretar metade como dividir a quantidade em dois grupos iguais. Resposta escolhida: “6 xícaras”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "bbf2cccf-ebd2-44ae-86f3-e6cdca3e6fc6",
+    "createdAt": "2026-12-18T22:27:13.295Z",
+    "studentName": "FiltroE2E1797632833254 Bia",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “A fração 4/4 representa qual quantidade?”: Quando todas as partes iguais são consideradas, temos um inteiro. Resposta escolhida: “Metade do inteiro”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Rafa comeu 2/8 de uma pizza e depois mais 3/8. Que parte comeu ao todo?”: Vale identificar que as partes consumidas devem ser somadas. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 4/5 − 1/5?”: Com denominadores iguais, subtraímos numeradores e mantemos o denominador. Resposta escolhida: “3/10”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma fita tinha 1 metro. Foram usados 3/8 de metro. Que fração restou?”: Vale reconhecer que o restante é o inteiro menos a parte usada. Resposta escolhida: “3/8”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "c6649ccb-f188-41e3-9b90-e88b0e39d24f",
+    "createdAt": "2026-12-18T22:27:13.310Z",
+    "studentName": "FiltroE2E1797632833254 Caio",
+    "topic": "fractions",
+    "overall": {
+      "correct": 4,
+      "total": 6,
+      "percentage": 67,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 4/5 − 1/5?”: Com denominadores iguais, subtraímos numeradores e mantemos o denominador. Resposta escolhida: “3/10”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Leo bebeu 2/3 de uma garrafa. Que fração falta beber para terminar?”: Pode ajudar pensar no inteiro como 3/3 e calcular o que falta. Resposta escolhida: “2/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "649bb003-f78f-4ed8-9f6e-d09ee73cf5ba",
+    "createdAt": "2026-12-18T22:27:16.060Z",
+    "studentName": "Teclado 1797632835199",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Leo bebeu 2/3 de uma garrafa. Que fração falta beber para terminar?”: Pode ajudar pensar no inteiro como 3/3 e calcular o que falta. Resposta escolhida: “2/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Na fração 3/5, o que representa o número 5?”: Pode haver confusão entre numerador e denominador. Resposta escolhida: “As partes pintadas”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 2/3 + 1/3?”: Com denominadores iguais, a soma pode formar um inteiro. Resposta escolhida: “3/6”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “De 5 partes iguais de uma bandeira, 2 são vermelhas. Que fração não é vermelha?”: Vale encontrar quantas partes não foram descritas como vermelhas. Resposta escolhida: “2/5”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma figura foi dividida em 6 partes iguais e 2 foram pintadas. Qual fração está pintada?”: Pode haver troca entre as partes consideradas e o total de partes. Resposta escolhida: “6/2”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "47f37807-f715-4904-b477-bdca72c4cb92",
+    "createdAt": "2026-12-18T22:27:16.168Z",
+    "studentName": "E2E rollback 1797632836156",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/5 + 1/2?”: Denominadores diferentes precisam ser representados em partes compatíveis. Resposta escolhida: “2/7”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma receita usa metade de 18 xícaras de farinha. Quantas xícaras são necessárias?”: Vale interpretar metade como dividir a quantidade em dois grupos iguais. Resposta escolhida: “6 xícaras”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “8/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 4/5 − 1/5?”: Com denominadores iguais, subtraímos numeradores e mantemos o denominador. Resposta escolhida: “3/10”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "52d394ba-2337-4a31-93d6-e1d55177536f",
+    "createdAt": "2026-12-18T22:36:06.398Z",
+    "studentName": "Ana",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma receita usa metade de 18 xícaras de farinha. Quantas xícaras são necessárias?”: Vale interpretar metade como dividir a quantidade em dois grupos iguais. Resposta escolhida: “6 xícaras”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “8/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma figura foi dividida em 6 partes iguais e 2 foram pintadas. Qual fração está pintada?”: Pode haver troca entre as partes consideradas e o total de partes. Resposta escolhida: “6/2”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 4/5 − 1/5?”: Com denominadores iguais, subtraímos numeradores e mantemos o denominador. Resposta escolhida: “3/10”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma garrafa tinha 3/4 de litro. Foram usados 1/4 de litro. Quanto sobrou?”: Vale relacionar “foram usados” a uma subtração. Resposta escolhida: “4/4 de litro”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "a7b74c55-23f5-4bb6-949e-d05a19b2da22",
+    "createdAt": "2026-12-18T22:36:08.544Z",
+    "studentName": "FiltroE2E1797633368517 Ana",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma fita tinha 1 metro. Foram usados 3/8 de metro. Que fração restou?”: Vale reconhecer que o restante é o inteiro menos a parte usada. Resposta escolhida: “3/8”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/5 + 1/2?”: Denominadores diferentes precisam ser representados em partes compatíveis. Resposta escolhida: “2/7”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração equivale a 1/2?”: Pode ser necessário praticar frações equivalentes. Resposta escolhida: “1/4”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “A fração 4/4 representa qual quantidade?”: Quando todas as partes iguais são consideradas, temos um inteiro. Resposta escolhida: “Metade do inteiro”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "9f2f4e62-be2c-4532-9d12-910608a998b6",
+    "createdAt": "2026-12-18T22:36:08.563Z",
+    "studentName": "FiltroE2E1797633368517 Bia",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “A fração 4/4 representa qual quantidade?”: Quando todas as partes iguais são consideradas, temos um inteiro. Resposta escolhida: “Metade do inteiro”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “De 5 partes iguais de uma bandeira, 2 são vermelhas. Que fração não é vermelha?”: Vale encontrar quantas partes não foram descritas como vermelhas. Resposta escolhida: “2/5”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/3 + 1/6?”: Pode ajudar encontrar um denominador comum antes de somar. Resposta escolhida: “2/9”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 3/8 + 2/8?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "367dd711-d453-4893-9cf4-21d7a29c5039",
+    "createdAt": "2026-12-18T22:36:08.580Z",
+    "studentName": "FiltroE2E1797633368517 Caio",
+    "topic": "fractions",
+    "overall": {
+      "correct": 3,
+      "total": 6,
+      "percentage": 50,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 3/4 − 1/2?”: Pode ser necessário reescrever 1/2 como 2/4 antes de subtrair. Resposta escolhida: “2/2”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma garrafa tinha 3/4 de litro. Foram usados 1/4 de litro. Quanto sobrou?”: Vale relacionar “foram usados” a uma subtração. Resposta escolhida: “4/4 de litro”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Rafa comeu 2/8 de uma pizza e depois mais 3/8. Que parte comeu ao todo?”: Vale identificar que as partes consumidas devem ser somadas. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "59b535d0-8fa1-44a6-a9c7-b94b64d04818",
+    "createdAt": "2026-12-18T22:36:11.252Z",
+    "studentName": "Teclado 1797633370429",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma receita usa metade de 18 xícaras de farinha. Quantas xícaras são necessárias?”: Vale interpretar metade como dividir a quantidade em dois grupos iguais. Resposta escolhida: “6 xícaras”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/3 + 1/6?”: Pode ajudar encontrar um denominador comum antes de somar. Resposta escolhida: “2/9”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Na fração 3/5, o que representa o número 5?”: Pode haver confusão entre numerador e denominador. Resposta escolhida: “As partes pintadas”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Rafa comeu 2/8 de uma pizza e depois mais 3/8. Que parte comeu ao todo?”: Vale identificar que as partes consumidas devem ser somadas. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "6fd8158c-ed18-4777-9fb0-5caf834129a1",
+    "createdAt": "2026-12-18T22:36:11.362Z",
+    "studentName": "E2E rollback 1797633371348",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “De 5 partes iguais de uma bandeira, 2 são vermelhas. Que fração não é vermelha?”: Vale encontrar quantas partes não foram descritas como vermelhas. Resposta escolhida: “2/5”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/5 + 1/2?”: Denominadores diferentes precisam ser representados em partes compatíveis. Resposta escolhida: “2/7”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma receita usa metade de 18 xícaras de farinha. Quantas xícaras são necessárias?”: Vale interpretar metade como dividir a quantidade em dois grupos iguais. Resposta escolhida: “6 xícaras”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 3/8 + 2/8?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “5/16”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "cfa65bf1-75ca-4345-94fa-dadb65f4a627",
+    "createdAt": "2026-12-18T23:36:49.417Z",
+    "studentName": "Teste Pagina��o 01 - Lia",
+    "topic": "fractions",
+    "overall": {
+      "correct": 0,
+      "total": 6,
+      "percentage": 0,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “3/4 da trilha”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “3/5”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “7/5”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/4”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “9 biscoitos”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "673c3c44-c3bb-4b99-beb4-b0e4a6e11914",
+    "createdAt": "2026-12-18T23:36:49.434Z",
+    "studentName": "Teste Pagina��o 02 - Ivo",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “2/4 da trilha”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “2/6”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “3/5”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/4”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “9 biscoitos”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "705dd108-7530-49ff-b72a-c5e588abee78",
+    "createdAt": "2026-12-18T23:36:49.443Z",
+    "studentName": "Teste Pagina��o 03 - Maya",
+    "topic": "fractions",
+    "overall": {
+      "correct": 0,
+      "total": 6,
+      "percentage": 0,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “2/4 da trilha”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “3/5”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “7/5”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/6”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “3 biscoitos”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "984513d6-8440-4d9d-856e-ec9a18559345",
+    "createdAt": "2026-12-18T23:36:49.452Z",
+    "studentName": "Teste Pagina��o 04 - Luna",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “2/4 da trilha”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “3/5”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “5/2”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “3 biscoitos”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "16e8df7c-b145-4059-98c8-8bdfd49bcb5f",
+    "createdAt": "2026-12-18T23:36:49.462Z",
+    "studentName": "Teste Pagina��o 05 - Maya",
+    "topic": "fractions",
+    "overall": {
+      "correct": 3,
+      "total": 6,
+      "percentage": 50,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “2/4 da trilha”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “8/3”; raciocínio: “Separei as informações do enunciado.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "b12fd802-1483-476e-a67d-b70bef0a61aa",
+    "createdAt": "2026-12-18T23:36:49.471Z",
+    "studentName": "Teste Pagina��o 06 - Ravi",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “3/4 da trilha”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “8/3”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “5/2”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/6”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "ae070fba-1503-4c5f-a9be-0fbe54026428",
+    "createdAt": "2026-12-18T23:36:49.480Z",
+    "studentName": "Teste Pagina��o 07 - Duda",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “3/4 da trilha”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “3/5”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “7/5”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/4”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "a8fa0a2a-a299-49a9-99ab-c0b6b96e8d99",
+    "createdAt": "2026-12-18T23:36:49.489Z",
+    "studentName": "Teste Pagina��o 08 - Lia",
+    "topic": "fractions",
+    "overall": {
+      "correct": 4,
+      "total": 6,
+      "percentage": 67,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [
+      "Operações com frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “5/2”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “9 biscoitos”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "7b8f5510-eec4-41e8-b543-955ca6f35802",
+    "createdAt": "2026-12-18T23:36:49.497Z",
+    "studentName": "Teste Pagina��o 09 - Noah",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “8/3”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “5/2”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/4”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “3 biscoitos”; raciocínio: “Tentei estimar o resultado.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "ff7a258e-9cf9-4b2c-936d-7dafa29320e3",
+    "createdAt": "2026-12-18T23:36:49.507Z",
+    "studentName": "Teste Pagina��o 10 - Noah",
+    "topic": "fractions",
+    "overall": {
+      "correct": 4,
+      "total": 6,
+      "percentage": 67,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      }
+    ],
+    "strengths": [
+      "Interpretação de problemas: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “8/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "1fdd7d49-e038-4174-8b86-e8afb0e78c79",
+    "createdAt": "2026-12-18T23:36:49.523Z",
+    "studentName": "Teste Pagina��o 11 - Caio",
+    "topic": "fractions",
+    "overall": {
+      "correct": 0,
+      "total": 6,
+      "percentage": 0,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “2/4 da trilha”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “2/6”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “8/3”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “5/2”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/4”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “3 biscoitos”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "83aac535-3227-470c-971e-778197f522df",
+    "createdAt": "2026-12-18T23:36:49.534Z",
+    "studentName": "Teste Pagina��o 12 - Theo",
+    "topic": "fractions",
+    "overall": {
+      "correct": 4,
+      "total": 6,
+      "percentage": 67,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “2/4 da trilha”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “2/6”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "9e2b878a-d648-4b55-be9c-5bfb40e06344",
+    "createdAt": "2026-12-18T23:36:49.546Z",
+    "studentName": "Teste Pagina��o 13 - Bia",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “2/4 da trilha”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “2/6”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “7/5”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/6”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “9 biscoitos”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "b29f4ce2-8280-4912-8ffe-57912b4a5840",
+    "createdAt": "2026-12-18T23:36:49.558Z",
+    "studentName": "Teste Pagina��o 14 - Caio",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “3/4 da trilha”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “8/3”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “7/5”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “3 biscoitos”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "b217939e-55ef-47f3-b4be-ac500e113c76",
+    "createdAt": "2026-12-18T23:36:49.570Z",
+    "studentName": "Teste Pagina��o 15 - Caio",
+    "topic": "fractions",
+    "overall": {
+      "correct": 4,
+      "total": 6,
+      "percentage": 67,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [
+      "Compreensão de frações: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “3/4 da trilha”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "5b1526aa-b3da-4aee-bb17-588832a59b38",
+    "createdAt": "2026-12-18T23:36:49.583Z",
+    "studentName": "Teste Pagina��o 16 - Maya",
+    "topic": "fractions",
+    "overall": {
+      "correct": 3,
+      "total": 6,
+      "percentage": 50,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      }
+    ],
+    "strengths": [
+      "Interpretação de problemas: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “3/12”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “5/2”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/6”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "cb910c36-8e51-4fff-a7a6-ef5bf5b0f1e2",
+    "createdAt": "2026-12-18T23:36:49.593Z",
+    "studentName": "Teste Pagina��o 17 - Bia",
+    "topic": "fractions",
+    "overall": {
+      "correct": 1,
+      "total": 6,
+      "percentage": 17,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “2/4 da trilha”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “2/6”; raciocínio: “Separei as informações do enunciado.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “3/5”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/4”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “9 biscoitos”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "9991d195-ce34-4200-bc57-7f5e247b3705",
+    "createdAt": "2026-12-18T23:36:49.601Z",
+    "studentName": "Teste Pagina��o 18 - Maya",
+    "topic": "fractions",
+    "overall": {
+      "correct": 2,
+      "total": 6,
+      "percentage": 33,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “3/5”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “7/5”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/4”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “3 biscoitos”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "7ed3de95-6ef4-461f-94e1-8085164dd53f",
+    "createdAt": "2026-12-18T23:36:49.609Z",
+    "studentName": "Teste Pagina��o 19 - Lia",
+    "topic": "fractions",
+    "overall": {
+      "correct": 0,
+      "total": 6,
+      "percentage": 0,
+      "level": "needs-attention"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      }
+    ],
+    "strengths": [],
+    "difficulties": [
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Metade de uma trilha tem árvores e um quarto tem flores. Que fração não tem árvores nem flores?”: Pode ajudar representar as partes descritas antes de calcular o restante. Resposta escolhida: “3/4 da trilha”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “2/6”; raciocínio: “Tive dúvida e escolhi a opção mais próxima.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “3/5”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Qual fração indica cinco partes de um total de sete partes iguais?”: Pode ser necessário praticar a leitura do numerador e denominador. Resposta escolhida: “7/5”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/4”; raciocínio: “Fiz um desenho ou imaginei as partes.”."
+      },
+      {
+        "title": "Interpretação de problemas",
+        "evidence": "Indício inicial em “Uma caixa tem 12 biscoitos. Bia comeu 1/3 deles. Quantos biscoitos ela comeu?”: Pode ajudar dividir a quantidade em três grupos iguais. Resposta escolhida: “3 biscoitos”; raciocínio: “Tentei estimar o resultado.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-problem-interpretation",
+        "title": "Praticar: interpretação de problemas",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "c33a8683-1a00-4627-811f-5370aae9ed0d",
+    "createdAt": "2026-12-18T23:36:49.617Z",
+    "studentName": "Teste Pagina��o 20 - Caio",
+    "topic": "fractions",
+    "overall": {
+      "correct": 3,
+      "total": 6,
+      "percentage": 50,
+      "level": "developing"
+    },
+    "skills": [
+      {
+        "group": "fraction-concepts",
+        "title": "Compreensão de frações",
+        "correct": 1,
+        "total": 2,
+        "percentage": 50,
+        "level": "developing"
+      },
+      {
+        "group": "fraction-operations",
+        "title": "Operações com frações",
+        "correct": 0,
+        "total": 2,
+        "percentage": 0,
+        "level": "needs-attention"
+      },
+      {
+        "group": "problem-interpretation",
+        "title": "Interpretação de problemas",
+        "correct": 2,
+        "total": 2,
+        "percentage": 100,
+        "level": "strong"
+      }
+    ],
+    "strengths": [
+      "Interpretação de problemas: 2 de 2 questões."
+    ],
+    "difficulties": [
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/6 + 2/6?”: Com denominadores iguais, somamos numeradores e mantemos o denominador. Resposta escolhida: “2/6”; raciocínio: “Usei uma regra de frações que aprendi.”."
+      },
+      {
+        "title": "Compreensão de frações",
+        "evidence": "Indício inicial em “Uma barra tem 8 partes iguais e 3 estão marcadas. Como representamos a parte marcada?”: Vale identificar o total de partes e quantas foram consideradas. Resposta escolhida: “3/5”; raciocínio: “Tentei estimar o resultado.”."
+      },
+      {
+        "title": "Operações com frações",
+        "evidence": "Indício inicial em “Quanto é 1/2 + 1/4?”: Pode ser necessário transformar as frações em partes do mesmo tamanho. Resposta escolhida: “2/4”; raciocínio: “Tentei estimar o resultado.”."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-fraction-concepts",
+        "title": "Praticar: compreensão de frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      },
+      {
+        "id": "rec-fraction-operations",
+        "title": "Praticar: operações com frações",
+        "rationale": "Uma atividade curta pode ajudar a consolidar esta habilidade. O resultado é um indício inicial baseado nas respostas.",
+        "steps": [
+          "Revise um exemplo resolvido.",
+          "Faça uma atividade com apoio visual.",
+          "Confira sua resposta explicando como pensou."
+        ],
+        "estimatedMinutes": 10,
+        "status": "pending"
+      }
+    ]
+  }
+]

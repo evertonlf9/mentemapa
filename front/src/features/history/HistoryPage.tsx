@@ -54,7 +54,7 @@ export function HistoryPage() {
       next.delete("page");
       if (next.toString() !== params.toString())
         setParams(next, { replace: true });
-    }, 300);
+    }, 500);
     return () => window.clearTimeout(timer);
   }, [searchDraft]);
   useEffect(() => {

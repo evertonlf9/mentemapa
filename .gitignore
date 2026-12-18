@@ -1,5 +1,4 @@
 node_modules/
 **/dist/
-back/data/diagnostics.json
 playwright-report/
 test-results/
