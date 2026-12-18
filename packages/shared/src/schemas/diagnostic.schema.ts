@@ -50,11 +50,20 @@ export const updateRecommendationProgressSchema = z.object({
   }),
 });
 
+export const diagnosticDraftAnswerSchema = z.object({
+  sessionId: z.string().uuid(),
+  studentName: studentNameSchema,
+  topic: z.literal("fractions"),
+  answer: diagnosticAnswerSchema,
+  questionIds: z.array(z.string().min(1)).length(6),
+});
+
 export type DiagnosticSubmission = z.infer<typeof diagnosticSubmissionSchema>;
 export type DiagnosticsListQuery = z.infer<typeof diagnosticsListQuerySchema>;
 export type RecommendationProgressUpdate = z.infer<
   typeof updateRecommendationProgressSchema
 >;
+export type DiagnosticDraftAnswer = z.infer<typeof diagnosticDraftAnswerSchema>;
 export type QuestionDto = {
   id: string;
   prompt: string;
