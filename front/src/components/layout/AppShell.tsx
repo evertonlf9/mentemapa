@@ -1,14 +1,46 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import { Link } from "react-router-dom";
 
-const readableTextSelector =
-  "h1, h2, h3, p, li, small, b, strong, span:not(.question-number), legend, blockquote, dt, dd, .score-number, .history-score";
-const interactiveAncestorSelector =
-  "a, button, input, select, textarea, label, [contenteditable='true'], [aria-hidden='true'], [role='progressbar']";
+const naturallyFocusableSelector =
+  "a, button, input, select, textarea, option, [contenteditable='true'], [aria-hidden='true'], [role='progressbar']";
+const readingFocusSelector = "main h1, main h2, main h3, [data-reading-focus]";
+
+type ReadingNavigation = {
+  enabled: boolean;
+  toggle: () => void;
+};
+const ReadingNavigationContext = createContext<ReadingNavigation>({
+  enabled: false,
+  toggle: () => undefined,
+});
+
+export function ReadingNavigationProvider({
+  children,
+}: {
+  children: ReactNode;
+}) {
+  const [enabled, setEnabled] = useState(false);
+  return (
+    <ReadingNavigationContext.Provider
+      value={{ enabled, toggle: () => setEnabled((current) => !current) }}
+    >
+      {children}
+    </ReadingNavigationContext.Provider>
+  );
+}
 
 export function AppShell({ children }: { children: ReactNode }) {
   const shellRef = useRef<HTMLDivElement>(null);
-  const [readingMode, setReadingMode] = useState(true);
+  const readingNavigation = useContext(ReadingNavigationContext);
+  const { enabled: readingMode, toggle } = readingNavigation;
+  const wasReadingMode = useRef(false);
 
   useEffect(() => {
     const shell = shellRef.current;
@@ -20,36 +52,32 @@ export function AppShell({ children }: { children: ReactNode }) {
         .forEach((element) => {
           const original = element.dataset.readingOriginalTabindex;
           if (original === "none") element.removeAttribute("tabindex");
-          else if (original !== undefined) element.setAttribute("tabindex", original);
+          else if (original !== undefined)
+            element.setAttribute("tabindex", original);
           delete element.dataset.readingOriginalTabindex;
         });
     };
 
     restoreTabStops();
     if (readingMode) {
-      shell.querySelectorAll<HTMLElement>(readableTextSelector).forEach((element) => {
-        if (
-          !element.textContent?.trim() ||
-          element.closest(interactiveAncestorSelector)
-        ) return;
-
-        element.dataset.readingOriginalTabindex =
-          element.getAttribute("tabindex") ?? "none";
-        element.tabIndex = 0;
-      });
+      shell
+        .querySelectorAll<HTMLElement>(readingFocusSelector)
+        .forEach((element) => {
+          if (element.matches(naturallyFocusableSelector)) return;
+          element.dataset.readingOriginalTabindex =
+            element.getAttribute("tabindex") ?? "none";
+          element.tabIndex = 0;
+        });
+      if (!wasReadingMode.current) {
+        shell
+          .querySelector<HTMLElement>("main h1")
+          ?.focus({ preventScroll: true });
+      }
     }
+    wasReadingMode.current = readingMode;
 
     return restoreTabStops;
   }, [children, readingMode]);
-
-  function toggleReadingMode() {
-    const next = !readingMode;
-    window.sessionStorage.setItem(
-      "mentemapa-reading-mode",
-      next ? "on" : "off",
-    );
-    setReadingMode(next);
-  }
 
   return (
     <div
@@ -69,9 +97,9 @@ export function AppShell({ children }: { children: ReactNode }) {
             className="reading-mode-toggle"
             type="button"
             aria-pressed={readingMode}
-            onClick={toggleReadingMode}
+            onClick={toggle}
           >
-            Navegar por textos
+            Navegar por títulos
           </button>
         </nav>
       </header>

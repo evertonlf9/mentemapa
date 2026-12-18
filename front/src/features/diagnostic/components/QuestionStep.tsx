@@ -65,7 +65,7 @@ export function QuestionStep({
 
   return (
     <fieldset className="question-card">
-      <legend id="current-question" tabIndex={0}>
+      <legend id="current-question">
         <span className="question-number">{index + 1}</span>
         {question.prompt}
       </legend>
@@ -102,11 +102,7 @@ export function QuestionStep({
           {optionError}
         </p>
       )}
-      <label
-        className="field-label reasoning-label"
-        htmlFor="reasoning"
-        tabIndex={0}
-      >
+      <label className="field-label reasoning-label" htmlFor="reasoning">
         Como você chegou a essa resposta?
       </label>
       <select

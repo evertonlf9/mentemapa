@@ -54,7 +54,6 @@ export function DiagnosticPage() {
   const exitLinkRef = useRef<HTMLAnchorElement>(null);
   const stayButtonRef = useRef<HTMLButtonElement>(null);
   const navigate = useNavigate();
-  const titleRef = useRef<HTMLHeadingElement>(null);
   const {
     register,
     handleSubmit,
@@ -141,11 +140,6 @@ export function DiagnosticPage() {
     return () => controller.abort();
   }, []);
 
-  useEffect(() => {
-    if (!loading && !loadError && questions.length > 0) {
-      titleRef.current?.focus();
-    }
-  }, [loading, loadError, questions.length]);
   const currentAnswers = watch("answers");
   useEffect(() => {
     if (questions.length)
@@ -301,7 +295,7 @@ export function DiagnosticPage() {
           ← Sair do diagnóstico
         </Link>
         <p className="eyebrow">MATEMÁTICA · FRAÇÕES</p>
-        <h1 ref={titleRef} tabIndex={-1}>
+        <h1 tabIndex={-1}>
           Vamos entender seu raciocínio
         </h1>
         <p className="lead">

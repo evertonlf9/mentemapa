@@ -264,7 +264,9 @@ export function ResultPage() {
               }
             >
               {savingProgress
-                ? "Salvando…"
+                ? recommendation.status === "completed"
+                  ? "Concluída — salvando…"
+                  : "Pendente — salvando…"
                 : recommendation.status === "completed"
                   ? "✓ Concluída — marcar pendente"
                   : "Marcar como concluída"}
