@@ -19,8 +19,8 @@ import {
   type DiagnosticDraft,
   type Question,
 } from '../domain/models.js';
-import type { DiagnosticRepository } from '../domain/ports/diagnostic-repository.js';
-import type { QuestionRepository } from '../domain/ports/question-repository.js';
+import type { DiagnosticRepository } from '../domain/repository/diagnostic-repository.js';
+import type { QuestionRepository } from '../domain/repository/question-repository.js';
 
 export class DiagnosticsService {
   constructor(
@@ -88,8 +88,15 @@ export class DiagnosticsService {
     const bank = this.questions.findAll();
     const questions = draft.questionIds.map((id) => {
       const question = bank.find((item) => item.id === id);
-      if (!question) throw new InvalidDiagnosticError('As questões deste rascunho não estão mais disponíveis.');
-      const { correctOptionId: _answerKey, misconception: _misconception, ...publicQuestion } = question;
+      if (!question)
+        throw new InvalidDiagnosticError(
+          'As questões deste rascunho não estão mais disponíveis.',
+        );
+      const {
+        correctOptionId: _answerKey,
+        misconception: _misconception,
+        ...publicQuestion
+      } = question;
       return publicQuestion;
     });
     return { ...draft, questions };

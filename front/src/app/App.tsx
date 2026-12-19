@@ -11,6 +11,7 @@ import "./App.css";
 function RouteFocusManager() {
   const { pathname } = useLocation();
   const previousPathname = useRef<string | null>(null);
+  
   useEffect(() => {
     if (previousPathname.current === null) {
       previousPathname.current = pathname;

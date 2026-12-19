@@ -9,7 +9,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import type { DiagnosticDraft, DiagnosticRecord } from '../../domain/models.js';
-import type { DiagnosticRepository } from '../../domain/ports/diagnostic-repository.js';
+import type { DiagnosticRepository } from '../../domain/repository/diagnostic-repository.js';
 
 const levelSchema = z.enum(['needs-attention', 'developing', 'strong']);
 const recommendationSchema = z.object({

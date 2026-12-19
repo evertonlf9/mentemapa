@@ -11,9 +11,9 @@ import type {
 import {
   DIAGNOSTIC_REPOSITORY,
   type DiagnosticRepository,
-} from '../src/diagnostics/domain/ports/diagnostic-repository.js';
-import { QUESTION_REPOSITORY } from '../src/diagnostics/domain/ports/question-repository.js';
-import type { QuestionRepository } from '../src/diagnostics/domain/ports/question-repository.js';
+} from '../src/diagnostics/domain/repository/diagnostic-repository.js';
+import { QUESTION_REPOSITORY } from '../src/diagnostics/domain/repository/question-repository.js';
+import type { QuestionRepository } from '../src/diagnostics/domain/repository/question-repository.js';
 import { AppModule } from '../src/app.module.js';
 
 class MemoryDiagnosticRepository implements DiagnosticRepository {

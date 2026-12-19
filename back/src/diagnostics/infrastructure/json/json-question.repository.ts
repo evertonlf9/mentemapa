@@ -3,7 +3,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { reasoningOptions, type Question } from '../../domain/models.js';
-import type { QuestionRepository } from '../../domain/ports/question-repository.js';
+import type { QuestionRepository } from '../../domain/repository/question-repository.js';
 
 const groups = [
   'fraction-concepts',
