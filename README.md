@@ -14,7 +14,7 @@ O MenteMapa é um MVP educacional para ajudar estudantes a refletir sobre como e
 
 ## Instalar Node.js e npm
 
-O projeto requer Node.js 22 ou superior. O npm é instalado junto com o Node.js; não é necessário instalá-lo separadamente.
+O projeto requer Node.js 26 ou superior. O npm é instalado junto com o Node.js; não é necessário instalá-lo separadamente.
 
 ### Windows
 
@@ -37,11 +37,11 @@ O `nvm` permite instalar e alternar versões do Node.js por usuário. No Termina
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh | bash
 ```
 
-Feche e abra o Terminal e, na pasta do projeto ou em qualquer pasta, instale e selecione o Node.js 22:
+Feche e abra o Terminal e, na pasta do projeto ou em qualquer pasta, instale e selecione o Node.js 26:
 
 ```bash
-nvm install 22
-nvm use 22
+nvm install 26
+nvm use 26
 node --version
 npm --version
 ```
