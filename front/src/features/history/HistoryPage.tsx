@@ -46,9 +46,11 @@ export function HistoryPage() {
     setSearchDraft(params.get("q") ?? "");
   }, [params]);
   useEffect(() => {
+    const value = searchDraft.trim();
+    if (value === (params.get("q") ?? "")) return;
+
     const timer = window.setTimeout(() => {
       const next = new URLSearchParams(params);
-      const value = searchDraft.trim();
       if (value) next.set("q", value);
       else next.delete("q");
       next.delete("page");
@@ -56,7 +58,7 @@ export function HistoryPage() {
         setParams(next, { replace: true });
     }, 500);
     return () => window.clearTimeout(timer);
-  }, [searchDraft]);
+  }, [searchDraft, params, setParams]);
   useEffect(() => {
     const controller = new AbortController();
     setLoading(true);

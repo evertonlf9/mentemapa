@@ -75,11 +75,24 @@ O histórico `back/data/diagnostics.json` é criado e atualizado pela API; reini
 ## Verificações
 
 ```bash
+npm test
+npm run typecheck
+npm run lint
 npm run build
 npm run test:e2e
 ```
 
-O build compila primeiro os schemas compartilhados, depois frontend e backend. O Playwright inicia ou reutiliza os dois servidores.
+O manual para estudantes estÃ¡ em [`MANUAL.md`](MANUAL.md). A revisÃ£o final com resultados e itens ainda nÃ£o verificados estÃ¡ em [`docs/REVISAO-FINAL-RESULTADO.md`](docs/REVISAO-FINAL-RESULTADO.md).
+
+O build compila primeiro os schemas compartilhados, depois frontend e backend. O Playwright inicia frontend e backend em processos próprios e usa uma pasta de dados temporária isolada.
+
+Para gerar/atualizar as capturas do manual no PowerShell:
+
+```powershell
+$env:CAPTURE_MANUAL = "true"
+npm run test:e2e
+Remove-Item Env:CAPTURE_MANUAL
+```
 
 | Requisito | Evidência |
 |---|---|
