@@ -1,5 +1,5 @@
 import { expect, test, type Route } from '@playwright/test';
-import { createSeedDiagnostic } from './helpers';
+import { captureManualScreenshot, createSeedDiagnostic } from './helpers';
 
 test('atividade otimista reverte para pendente e mostra erro quando o backend falha', async ({ page, request }) => {
   const diagnostic = await createSeedDiagnostic(request, `E2E rollback ${Date.now()}`);
@@ -23,6 +23,7 @@ test('atividade otimista reverte para pendente e mostra erro quando o backend fa
   releaseFailure();
   await expect(page.getByRole('button', { name: 'Marcar como concluída' })).toBeVisible();
   await expect(page.getByRole('status')).toContainText('estado anterior foi restaurado');
+  await captureManualScreenshot(page, '05-rollback-notificacao.png');
   await page.reload();
   await expect(page.getByRole('button', { name: 'Marcar como concluída' })).toBeVisible();
 });

@@ -1,4 +1,11 @@
-import { cleanup, render, screen, waitFor } from "@testing-library/react";
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
@@ -28,7 +35,38 @@ function renderHistory(initial = "/diagnosticos") {
 }
 
 describe("HistoryPage", () => {
-  afterEach(cleanup);
+  afterEach(() => {
+    cleanup();
+    vi.useRealTimers();
+  });
+
+  it("aguarda 500 ms sem digitação antes de buscar no backend", async () => {
+    vi.useFakeTimers();
+    const listDiagnostics = vi
+      .spyOn(apiClient, "listDiagnostics")
+      .mockResolvedValue(empty);
+    renderHistory();
+
+    fireEvent.change(screen.getByLabelText("Buscar diagnósticos"), {
+      target: { value: "bia" },
+    });
+    expect(listDiagnostics).toHaveBeenCalledTimes(1);
+
+    await act(async () => {
+      await vi.advanceTimersByTimeAsync(499);
+    });
+    expect(listDiagnostics).toHaveBeenCalledTimes(1);
+
+    await act(async () => {
+      await vi.advanceTimersByTimeAsync(1);
+    });
+    expect(listDiagnostics).toHaveBeenCalledTimes(2);
+    expect(listDiagnostics).toHaveBeenLastCalledWith(
+      "q=bia",
+      expect.anything(),
+    );
+    vi.useRealTimers();
+  });
 
   it("reflete filtros na URL e restaura filtros quando a navegação retorna", async () => {
     const user = userEvent.setup();

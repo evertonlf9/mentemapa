@@ -1,9 +1,11 @@
 import { test, expect, type Route } from "@playwright/test";
+import { captureManualScreenshot } from "./helpers";
 
 test("estudante completa o diagnóstico em etapas e abre seu mapa", async ({
   page,
 }) => {
   await page.goto("/");
+  await captureManualScreenshot(page, "01-inicio.png");
   await expect(page).toHaveTitle(/MenteMapa/i);
   await page.getByLabel("Seu nome").fill("Ana");
   await page.getByRole("button", { name: /Começar diagnóstico/i }).click();
@@ -11,6 +13,7 @@ test("estudante completa o diagnóstico em etapas e abre seu mapa", async ({
     page.getByRole("heading", { name: /Vamos entender seu raciocínio/i }),
   ).toBeVisible();
   await expect(page.getByText("Questão 1 de 6")).toBeVisible();
+  await captureManualScreenshot(page, "02-diagnostico.png");
 
   for (let index = 0; index < 6; index += 1) {
     const question = page.locator("fieldset.question-card");
@@ -36,6 +39,7 @@ test("estudante completa o diagnóstico em etapas e abre seu mapa", async ({
   await expect(page.getByText(/baseada em seis questões/)).toBeVisible();
   await expect(page.getByRole("heading", { name: "Habilidades observadas" })).toBeVisible();
   await expect(page.getByRole("progressbar")).toHaveCount(3);
+  await captureManualScreenshot(page, "03-mapa-aprendizagem.png");
   const resultUrl = page.url();
   await page.reload();
   await expect(page).toHaveURL(resultUrl);

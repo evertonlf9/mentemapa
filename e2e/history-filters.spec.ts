@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { createSeedDiagnostic } from './helpers';
+import { captureManualScreenshot, createSeedDiagnostic } from './helpers';
 
 test('histórico filtra, pagina pelo histórico do navegador e abre a URL em outra página', async ({ page, request, browser }) => {
   const prefix = `FiltroE2E${Date.now()}`;
@@ -13,6 +13,7 @@ test('histórico filtra, pagina pelo histórico do navegador e abre a URL em out
   await expect(page).toHaveURL(new RegExp(`q=${prefix}`));
   await expect(page.getByText(`${prefix} Ana`)).toBeVisible();
   await expect(page.locator('.history-item')).toHaveCount(3);
+  await captureManualScreenshot(page, '04-historico.png');
   await page.getByLabel('Desempenho').selectOption(first.overall.level);
   await expect(page).toHaveURL(new RegExp(`performance=${first.overall.level}`));
   await page.getByLabel('Atividade recomendada').selectOption('pending');

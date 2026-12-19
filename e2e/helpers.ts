@@ -1,4 +1,14 @@
 import type { APIRequestContext } from "@playwright/test";
+import { mkdir } from "node:fs/promises";
+import { resolve } from "node:path";
+import type { Page } from "@playwright/test";
+
+export async function captureManualScreenshot(page: Page, filename: string) {
+  if (process.env.CAPTURE_MANUAL !== "true") return;
+  const directory = resolve(process.cwd(), "docs", "screenshots");
+  await mkdir(directory, { recursive: true });
+  await page.screenshot({ path: resolve(directory, filename), fullPage: true });
+}
 
 export async function createSeedDiagnostic(
   request: APIRequestContext,
