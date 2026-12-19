@@ -3,7 +3,7 @@ import {
   DiagnosticNotFoundError,
   InvalidDiagnosticError,
   RecommendationNotFoundError,
-} from '../domain/errors/application-errors.js';
+} from '../domain/errors/diagnostic-errors.js';
 
 type HttpResponse = {
   status(code: number): { json(body: { message: string }): void };
@@ -14,7 +14,7 @@ type HttpResponse = {
   DiagnosticNotFoundError,
   RecommendationNotFoundError,
 )
-export class ApplicationErrorsFilter implements ExceptionFilter {
+export class DiagnosticErrorsFilter implements ExceptionFilter {
   catch(
     exception:
       | InvalidDiagnosticError

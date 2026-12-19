@@ -10,7 +10,7 @@ import {
   DiagnosticNotFoundError,
   InvalidDiagnosticError,
   RecommendationNotFoundError,
-} from '../domain/errors/application-errors.js';
+} from '../domain/errors/diagnostic-errors.js';
 import { analyzeLearning } from '../domain/learning-analysis.js';
 import {
   questionGroups,

@@ -7,14 +7,14 @@ export class InvalidDiagnosticError extends Error {
 
 export class DiagnosticNotFoundError extends Error {
   constructor() {
-    super('Diagnóstico não encontrado.');
+    super('DiagnÃ³stico nÃ£o encontrado.');
     this.name = 'DiagnosticNotFoundError';
   }
 }
 
 export class RecommendationNotFoundError extends Error {
   constructor() {
-    super('Recomendação não encontrada.');
+    super('Atividade recomendada nÃ£o encontrada.');
     this.name = 'RecommendationNotFoundError';
   }
 }

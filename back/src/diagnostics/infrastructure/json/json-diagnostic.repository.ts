@@ -1,15 +1,13 @@
 import {
   existsSync,
-  mkdirSync,
   readFileSync,
-  renameSync,
-  writeFileSync,
 } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import type { DiagnosticDraft, DiagnosticRecord } from '../../domain/models.js';
 import type { DiagnosticRepository } from '../../domain/repository/diagnostic-repository.js';
+import { writeJsonFileAtomically } from './write-json-file.js';
 
 const levelSchema = z.enum(['needs-attention', 'developing', 'strong']);
 const recommendationSchema = z.object({
@@ -51,11 +49,11 @@ const defaultDataDirectory = resolve(
   '../../../../data',
 );
 
-const dataDirectory = process.env.MENTEMAPA_DATA_DIR
+const diagnosticDataDirectory = process.env.MENTEMAPA_DATA_DIR
   ? resolve(process.env.MENTEMAPA_DATA_DIR)
   : defaultDataDirectory;
-const historyPath = resolve(dataDirectory, 'diagnostics.json');
-const draftsPath = resolve(dataDirectory, 'diagnostic-drafts.json');
+const historyPath = resolve(diagnosticDataDirectory, 'diagnostics.json');
+const draftsPath = resolve(diagnosticDataDirectory, 'diagnostic-drafts.json');
 
 function loadRecords(): Map<string, DiagnosticRecord> {
   if (!existsSync(historyPath)) return new Map();
@@ -104,15 +102,10 @@ export class JsonDiagnosticRepository implements DiagnosticRepository {
   }
 
   save(diagnostic: DiagnosticRecord): void {
+    const nextRecords = new Map(this.records);
+    nextRecords.set(diagnostic.id, diagnostic);
+    writeJsonFileAtomically(historyPath, [...nextRecords.values()]);
     this.records.set(diagnostic.id, diagnostic);
-    mkdirSync(dataDirectory, { recursive: true });
-    const temporaryPath = historyPath + '.tmp';
-    writeFileSync(
-      temporaryPath,
-      JSON.stringify(this.findAll(), null, 2) + '\n',
-      'utf8',
-    );
-    renameSync(temporaryPath, historyPath);
   }
 
   findDraftById(id: string): DiagnosticDraft | undefined {
@@ -120,14 +113,9 @@ export class JsonDiagnosticRepository implements DiagnosticRepository {
   }
 
   saveDraft(draft: DiagnosticDraft): void {
+    const nextDrafts = new Map(this.drafts);
+    nextDrafts.set(draft.sessionId, draft);
+    writeJsonFileAtomically(draftsPath, [...nextDrafts.values()]);
     this.drafts.set(draft.sessionId, draft);
-    mkdirSync(dataDirectory, { recursive: true });
-    const temporaryPath = draftsPath + '.tmp';
-    writeFileSync(
-      temporaryPath,
-      JSON.stringify([...this.drafts.values()], null, 2) + '\n',
-      'utf8',
-    );
-    renameSync(temporaryPath, draftsPath);
   }
 }

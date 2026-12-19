@@ -7,7 +7,7 @@ import { QUESTION_REPOSITORY } from './domain/repository/question-repository.js'
 import { DiagnosticsService } from './application/diagnostics.service.js';
 import { JsonDiagnosticRepository } from './infrastructure/json/json-diagnostic.repository.js';
 import { JsonQuestionRepository } from './infrastructure/json/json-question.repository.js';
-import { ApplicationErrorsFilter } from './presentation/application-errors.filter.js';
+import { DiagnosticErrorsFilter } from './presentation/diagnostic-errors.filter.js';
 import { DiagnosticsController } from './presentation/diagnostics.controller.js';
 import { QuestionsController } from './presentation/questions.controller.js';
 
@@ -26,7 +26,7 @@ import { QuestionsController } from './presentation/questions.controller.js';
         diagnostics: DiagnosticRepository,
       ) => new DiagnosticsService(questions, diagnostics),
     },
-    { provide: APP_FILTER, useClass: ApplicationErrorsFilter },
+    { provide: APP_FILTER, useClass: DiagnosticErrorsFilter },
   ],
 })
 export class DiagnosticsModule {}

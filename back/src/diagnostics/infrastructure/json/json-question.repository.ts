@@ -27,7 +27,7 @@ const questionSeedSchema = z
     'Gabarito ausente do catálogo de questões.',
   );
 
-const dataDirectory = resolve(
+const questionBankDirectory = resolve(
   dirname(fileURLToPath(import.meta.url)),
   '../../../../data',
 );
@@ -36,7 +36,7 @@ export class JsonQuestionRepository implements QuestionRepository {
   private readonly questions: Question[];
 
   constructor() {
-    const filePath = resolve(dataDirectory, 'questions.json');
+    const filePath = resolve(questionBankDirectory, 'questions.json');
     const contents: unknown = JSON.parse(readFileSync(filePath, 'utf8'));
     const seeds = z
       .array(questionSeedSchema)
