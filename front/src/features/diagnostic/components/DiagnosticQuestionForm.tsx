@@ -130,6 +130,7 @@ export function DiagnosticQuestionForm({
             className="button primary"
             type="submit"
             disabled={isSubmitting}
+            aria-busy={isSubmitting}
           >
             {isSubmitting ? "Preparando seu mapa…" : "Ver meu mapa →"}
           </button>
@@ -138,6 +139,7 @@ export function DiagnosticQuestionForm({
             className="button primary"
             type="button"
             disabled={savingAnswer}
+            aria-busy={savingAnswer}
             onClick={onNext}
           >
             {savingAnswer ? "Salvando…" : "Próxima →"}

@@ -34,6 +34,7 @@ export function RecommendationCard({
         className="button secondary"
         type="button"
         disabled={saving}
+        aria-busy={saving}
         onClick={() => onStatusChange(recommendation.id, recommendation.status)}
       >
         {saving
