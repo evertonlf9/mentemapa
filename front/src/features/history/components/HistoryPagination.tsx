@@ -14,9 +14,11 @@ export function HistoryPagination({ page, totalPages, onPageChange }: Props) {
       >
         ← Anterior
       </button>
+
       <span>
         Página {page} de {Math.max(1, totalPages)}
       </span>
+
       <button
         className="button secondary"
         type="button"

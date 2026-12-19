@@ -22,7 +22,9 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
     ...init,
     headers: { "Content-Type": "application/json", ...init?.headers },
   });
+
   const data: unknown = await response.json().catch(() => ({}));
+
   if (!response.ok) {
     const message =
       typeof data === "object" &&
@@ -33,20 +35,24 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
         : "Não foi possível concluir a solicitação.";
     throw new ApiError(message, response.status);
   }
+
   return data as T;
 }
 
 export const apiClient = {
+
   getQuestions: (signal?: AbortSignal) =>
     request<{ topic: "fractions"; questions: QuestionDto[] }>(
       "/questions?topic=fractions",
       { signal },
     ),
+
   createDiagnostic: (submission: DiagnosticSubmission) =>
     request<DiagnosticResultDto>("/diagnostics", {
       method: "POST",
       body: JSON.stringify(submission),
     }),
+
   saveDiagnosticAnswer: (draft: DiagnosticDraftAnswer, fail = false) =>
     request<{ sessionId: string; answers: DiagnosticDraftAnswer["answer"][] }>(
       "/diagnostics/drafts/answers",
@@ -56,15 +62,19 @@ export const apiClient = {
         body: JSON.stringify(draft),
       },
     ),
+
   getDiagnosticDraft: (sessionId: string, signal?: AbortSignal) =>
     request<{ sessionId: string; studentName?: string; questionIds?: string[]; answers: DiagnosticDraftAnswer["answer"][]; questions?: QuestionDto[] }>(
       "/diagnostics/drafts/" + sessionId,
       { signal },
     ),
+
   getDiagnostic: (id: string, signal?: AbortSignal) =>
     request<DiagnosticResultDto>("/diagnostics/" + id, { signal }),
+
   listDiagnostics: (query: string, signal?: AbortSignal) =>
     request<PaginatedDiagnosticsDto>("/diagnostics?" + query, { signal }),
+  
   updateRecommendation: (
     diagnosticId: string,
     recommendationId: string,

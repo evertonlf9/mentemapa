@@ -1,11 +1,13 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type JSX } from "react";
 import { Link, useParams } from "react-router-dom";
 import type { DiagnosticResultDto } from "@mentemapa/shared";
 import { AppShell } from "../../components/layout/AppShell";
 import { StatusMessage } from "../../components/feedback/StatusMessage";
+import { DemoFailureToggle } from "../../components/feedback/DemoFailureToggle";
 import { apiClient, ApiError } from "../../infrastructure/http/apiClient";
 
 export function ResultPage() {
+  
   const { diagnosticId = "" } = useParams();
   const [result, setResult] = useState<DiagnosticResultDto | null>(null);
   const [error, setError] = useState("");
@@ -17,15 +19,18 @@ export function ResultPage() {
   const [notice, setNotice] = useState("");
   const [retryCount, setRetryCount] = useState(0);
 
+
   useEffect(() => {
     const controller = new AbortController();
     setLoading(true);
     setError("");
     setNotFound(false);
+
     apiClient
       .getDiagnostic(diagnosticId, controller.signal)
       .then(setResult)
       .catch((problem: unknown) => {
+
         if (!controller.signal.aborted) {
           setError(
             problem instanceof Error
@@ -34,12 +39,60 @@ export function ResultPage() {
           );
           setNotFound(problem instanceof ApiError && problem.status === 404);
         }
+
       })
       .finally(() => {
         if (!controller.signal.aborted) setLoading(false);
       });
+
     return () => controller.abort();
+
   }, [diagnosticId, retryCount]);
+
+  function loaadingState(): JSX.Element | null {
+    if (loading) {
+      return (
+        <AppShell>
+          <main className="page">
+            <StatusMessage
+              title="Carregando seu mapa"
+              message="Estamos organizando suas respostas…"
+            />
+          </main>
+        </AppShell>
+      );
+    }
+
+    return null;
+  }
+
+  function errorState(): JSX.Element | null {
+    if (error || !result) {
+      return (
+        <AppShell>
+          <main className="page narrow">
+            <Link to="/diagnosticos" className="back-link">
+              ← Meu histórico
+            </Link>
+            <StatusMessage
+              title={
+                notFound
+                  ? "Diagnóstico não encontrado"
+                  : "Resultado indisponível"
+              }
+              message={error || "Não encontramos este diagnóstico."}
+              action={{
+                label: "Tentar novamente",
+                onClick: () => setRetryCount((value) => value + 1),
+              }}
+            />
+          </main>
+        </AppShell>
+      );
+    }
+
+    return null
+  }
 
   async function updateProgress(
     recommendationId: string,
@@ -69,7 +122,6 @@ export function ResultPage() {
       setFailNext(false);
       setNotice("Progresso salvo.");
     } catch (problem) {
-
       setResult({
         ...previousResult,
         recommendations: previousResult.recommendations.map((item) =>
@@ -83,45 +135,17 @@ export function ResultPage() {
           ? problem.message + " O estado anterior foi restaurado."
           : "Não foi possível salvar. O estado anterior foi restaurado.",
       );
-
     } finally {
       savingProgressRef.current = false;
       setSavingProgress(false);
     }
   }
 
-  if (loading)
-    return (
-      <AppShell>
-        <main className="page">
-          <StatusMessage
-            title="Carregando seu mapa"
-            message="Estamos organizando suas respostas…"
-          />
-        </main>
-      </AppShell>
-    );
+  loaadingState();
 
-  if (error || !result)
-    return (
-      <AppShell>
-        <main className="page narrow">
-          <Link to="/diagnosticos" className="back-link">
-            ← Meu histórico
-          </Link>
-          <StatusMessage
-            title={
-              notFound ? "Diagnóstico não encontrado" : "Resultado indisponível"
-            }
-            message={error || "Não encontramos este diagnóstico."}
-            action={{
-              label: "Tentar novamente",
-              onClick: () => setRetryCount((value) => value + 1),
-            }}
-          />
-        </main>
-      </AppShell>
-    );
+  errorState();
+
+  if (!result) return <></>;
 
   const levelLabel =
     result.overall.level === "strong"
@@ -130,6 +154,119 @@ export function ResultPage() {
         ? "Em desenvolvimento"
         : "Vale praticar mais";
   const recommendation = result.recommendations[0];
+
+  function links(): JSX.Element {
+    return (
+      <div className="step-actions">
+        <Link className="button secondary" to="/diagnosticos">
+          Ver histórico
+        </Link>
+        <Link className="button primary" to="/diagnostico">
+          Fazer novo diagnóstico →
+        </Link>
+      </div>
+    );
+  }
+
+  function skillsResult(): JSX.Element {
+    return (
+      <div className="skill-list">
+        {result?.skills.map((skill) => (
+          <article className="skill-card" key={skill.group}>
+            <div className="skill-head">
+              <b>{skill.title}</b>
+              <span>
+                {skill.correct} de {skill.total} questões
+              </span>
+            </div>
+            <div
+              className="progress"
+              role="progressbar"
+              aria-label={skill.title}
+              aria-valuemin={0}
+              aria-valuemax={skill.total}
+              aria-valuenow={skill.correct}
+            >
+              <span style={{ width: skill.percentage + "%" }} />
+            </div>
+            <small>
+              {skill.level === "strong"
+                ? "Ponto forte observado"
+                : skill.level === "developing"
+                  ? "Em desenvolvimento"
+                  : "Pode se beneficiar de mais prática"}
+            </small>
+          </article>
+        ))}
+      </div>
+    );
+  }
+
+  function recommendationSection(): JSX.Element | null {
+    if (recommendation) {
+      return (
+        <article className="recommendation">
+          <span className="eyebrow">
+            CERCA DE {recommendation.estimatedMinutes} MIN
+          </span>
+
+          <h3>{recommendation.title}</h3>
+          <p>{recommendation.rationale}</p>
+          <ol>
+            {recommendation.steps.map((step) => (
+              <li key={step}>{step}</li>
+            ))}
+          </ol>
+
+          <button
+            className="button secondary"
+            type="button"
+            disabled={savingProgress}
+            onClick={() =>
+              void updateProgress(recommendation.id, recommendation.status)
+            }
+          >
+            {savingProgress
+              ? recommendation.status === "completed"
+                ? "Concluída — salvando…"
+                : "Pendente — salvando…"
+              : recommendation.status === "completed"
+                ? "✓ Concluída — marcar pendente"
+                : "Marcar como concluída"}
+          </button>
+        </article>
+      );
+    }
+    return null;
+  }
+
+  function environmentState(): JSX.Element | null {
+    return (
+      <DemoFailureToggle
+        checked={failNext}
+        disabled={savingProgress}
+        label="Simular falha na próxima gravação (demonstração)"
+        onChange={setFailNext}
+      />
+    );
+  }
+
+  function scoreCard(): JSX.Element {
+    return (
+      <section className="score-card">
+        <div className="score-number">
+          {result?.overall.percentage}
+          <small>%</small>
+        </div>
+        <div>
+          <h2>
+            {result?.overall.correct} acertos de {result?.overall.total}
+          </h2>
+          <p>{levelLabel}. Uma orientação inicial baseada em seis questões.</p>
+        </div>
+      </section>
+    );
+  }
 
   return (
     <AppShell>
@@ -145,50 +282,13 @@ export function ResultPage() {
           Matemática · Frações ·{" "}
           {new Date(result.createdAt).toLocaleDateString("pt-BR")}
         </p>
-        <section className="score-card">
-          <div className="score-number">
-            {result.overall.percentage}
-            <small>%</small>
-          </div>
-          <div>
-            <h2>
-              {result.overall.correct} acertos de {result.overall.total}
-            </h2>
-            <p>
-              {levelLabel}. Uma orientação inicial baseada em seis questões.
-            </p>
-          </div>
-        </section>
+
+        {scoreCard()}
+
         <h2>Habilidades observadas</h2>
-        <div className="skill-list">
-          {result.skills.map((skill) => (
-            <article className="skill-card" key={skill.group}>
-              <div className="skill-head">
-                <b>{skill.title}</b>
-                <span>
-                  {skill.correct} de {skill.total} questões
-                </span>
-              </div>
-              <div
-                className="progress"
-                role="progressbar"
-                aria-label={skill.title}
-                aria-valuemin={0}
-                aria-valuemax={skill.total}
-                aria-valuenow={skill.correct}
-              >
-                <span style={{ width: skill.percentage + "%" }} />
-              </div>
-              <small>
-                {skill.level === "strong"
-                  ? "Ponto forte observado"
-                  : skill.level === "developing"
-                    ? "Em desenvolvimento"
-                    : "Pode se beneficiar de mais prática"}
-              </small>
-            </article>
-          ))}
-        </div>
+
+        {skillsResult()}
+
         <h2>Pontos fortes</h2>
         {result.strengths.length ? (
           <ul className="evidence-list">
@@ -221,68 +321,24 @@ export function ResultPage() {
         )}
 
         <h2>Sua próxima atividade</h2>
-        {import.meta.env.DEV && (
-          <label className="demo-failure">
-            <input
-              type="checkbox"
-              checked={failNext}
-              disabled={savingProgress}
-              onChange={(event) => setFailNext(event.target.checked)}
-            />{" "}
-            Simular falha na próxima gravação (demonstração)
-          </label>
-        )}
+        {environmentState()}
+
         {notice && (
           <p role="status" className="notice">
             {notice}
           </p>
         )}
+
         {savingProgress && (
           <p role="status" aria-live="polite" className="notice">
             Salvando o progresso…
           </p>
         )}
 
-        {recommendation && (
-          <article className="recommendation">
-            <span className="eyebrow">
-              CERCA DE {recommendation.estimatedMinutes} MIN
-            </span>
-            <h3>{recommendation.title}</h3>
-            <p>{recommendation.rationale}</p>
-            <ol>
-              {recommendation.steps.map((step) => (
-                <li key={step}>{step}</li>
-              ))}
-            </ol>
-            <button
-              className="button secondary"
-              type="button"
-              disabled={savingProgress}
-              onClick={() =>
-                void updateProgress(recommendation.id, recommendation.status)
-              }
-            >
-              {savingProgress
-                ? recommendation.status === "completed"
-                  ? "Concluída — salvando…"
-                  : "Pendente — salvando…"
-                : recommendation.status === "completed"
-                  ? "✓ Concluída — marcar pendente"
-                  : "Marcar como concluída"}
-            </button>
-          </article>
-        )}
-        
-        <div className="step-actions">
-          <Link className="button secondary" to="/diagnosticos">
-            Ver histórico
-          </Link>
-          <Link className="button primary" to="/diagnostico">
-            Fazer novo diagnóstico →
-          </Link>
-        </div>
+        {recommendationSection()}
+        {links()}
       </main>
     </AppShell>
   );
 }
+

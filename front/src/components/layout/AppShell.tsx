@@ -1,42 +1,15 @@
-import {
-  createContext,
-  useContext,
-  useEffect,
-  useRef,
-  useState,
-  type ReactNode,
-} from "react";
+import { useContext, useEffect, useRef, type JSX, type ReactNode } from "react";
 import { Link } from "react-router-dom";
+import { ReadingNavigationContext } from "../providers/ReadingNavigationProvider";
+
+export { ReadingNavigationProvider } from "../providers/ReadingNavigationProvider";
 
 const naturallyFocusableSelector =
   "a, button, input, select, textarea, option, [contenteditable='true'], [aria-hidden='true'], [role='progressbar']";
 const readingFocusSelector = "main h1, main h2, main h3, [data-reading-focus]";
 
-type ReadingNavigation = {
-  enabled: boolean;
-  toggle: () => void;
-};
-const ReadingNavigationContext = createContext<ReadingNavigation>({
-  enabled: false,
-  toggle: () => undefined,
-});
-
-export function ReadingNavigationProvider({
-  children,
-}: {
-  children: ReactNode;
-}) {
-  const [enabled, setEnabled] = useState(false);
-  return (
-    <ReadingNavigationContext.Provider
-      value={{ enabled, toggle: () => setEnabled((current) => !current) }}
-    >
-      {children}
-    </ReadingNavigationContext.Provider>
-  );
-}
-
 export function AppShell({ children }: { children: ReactNode }) {
+  
   const shellRef = useRef<HTMLDivElement>(null);
   const readingNavigation = useContext(ReadingNavigationContext);
   const { enabled: readingMode, toggle } = readingNavigation;
@@ -59,6 +32,7 @@ export function AppShell({ children }: { children: ReactNode }) {
     };
 
     restoreTabStops();
+
     if (readingMode) {
       shell
         .querySelectorAll<HTMLElement>(readingFocusSelector)
@@ -68,16 +42,45 @@ export function AppShell({ children }: { children: ReactNode }) {
             element.getAttribute("tabindex") ?? "none";
           element.tabIndex = 0;
         });
+
       if (!wasReadingMode.current) {
         shell
           .querySelector<HTMLElement>("main h1")
           ?.focus({ preventScroll: true });
       }
     }
+
     wasReadingMode.current = readingMode;
 
     return restoreTabStops;
   }, [children, readingMode]);
+
+  const navBar = (): JSX.Element => {
+    return (
+      <nav aria-label="Navegação principal">
+        <Link to="/diagnosticos">Meu histórico</Link>
+        <button
+          className="reading-mode-toggle"
+          type="button"
+          aria-pressed={readingMode}
+          onClick={toggle}
+        >
+          Navegar por títulos
+        </button>
+      </nav>
+    );
+  };
+
+  const footer = (): JSX.Element => {
+    return (
+      <footer>
+        <p>
+          Uma orientação inicial baseada nas suas respostas. Não é uma avaliação
+          definitiva.
+        </p>
+      </footer>
+    );
+  };
 
   return (
     <div
@@ -91,25 +94,13 @@ export function AppShell({ children }: { children: ReactNode }) {
           </span>
           MenteMapa
         </Link>
-        <nav aria-label="Navegação principal">
-          <Link to="/diagnosticos">Meu histórico</Link>
-          <button
-            className="reading-mode-toggle"
-            type="button"
-            aria-pressed={readingMode}
-            onClick={toggle}
-          >
-            Navegar por títulos
-          </button>
-        </nav>
+
+        {navBar()}
       </header>
+
       {children}
-      <footer>
-        <p>
-          Uma orientação inicial baseada nas suas respostas. Não é uma avaliação
-          definitiva.
-        </p>
-      </footer>
+
+      {footer()}
     </div>
   );
 }

@@ -1,4 +1,4 @@
-import { useEffect, useRef, type KeyboardEvent } from "react";
+import { useEffect, useRef, type JSX, type KeyboardEvent } from "react";
 import type { QuestionDto } from "@mentemapa/shared";
 
 type Props = {
@@ -63,17 +63,39 @@ export function QuestionStep({
     optionRefs.current[nextIndex]?.focus();
   }
 
+  function selectState(): JSX.Element {
+    return (
+      <select
+        id="reasoning"
+        className="text-input"
+        value={reasoningId}
+        aria-invalid={Boolean(reasoningError)}
+        aria-describedby={reasoningError ? reasoningErrorId : undefined}
+        onChange={(event) => onReasoningChange(event.target.value)}
+      >
+        <option value="">Selecione como você pensou</option>
+        {question.reasoningOptions.map((reason) => (
+          <option key={reason.id} value={reason.id}>
+            {reason.label}
+          </option>
+        ))}
+      </select>
+    );
+  }
+
   return (
     <fieldset className="question-card">
       <legend id="current-question">
         <span className="question-number">{index + 1}</span>
         {question.prompt}
       </legend>
+      
       <span className="field-label">Escolha uma resposta</span>
       <p className="keyboard-hint" id="keyboard-radio-help">
         Use as teclas de seta para percorrer as opções. Tab segue para o próximo
         campo.
       </p>
+
       {question.options.map((option, optionIndex) => (
         <label className="choice" key={option.id}>
           <input
@@ -97,29 +119,19 @@ export function QuestionStep({
           <span>{option.label}</span>
         </label>
       ))}
+
       {optionError && (
         <p className="field-error" id={optionErrorId} role="alert">
           {optionError}
         </p>
       )}
+
       <label className="field-label reasoning-label" htmlFor="reasoning">
         Como você chegou a essa resposta?
       </label>
-      <select
-        id="reasoning"
-        className="text-input"
-        value={reasoningId}
-        aria-invalid={Boolean(reasoningError)}
-        aria-describedby={reasoningError ? reasoningErrorId : undefined}
-        onChange={(event) => onReasoningChange(event.target.value)}
-      >
-        <option value="">Selecione como você pensou</option>
-        {question.reasoningOptions.map((reason) => (
-          <option key={reason.id} value={reason.id}>
-            {reason.label}
-          </option>
-        ))}
-      </select>
+
+      {selectState()}
+
       {reasoningError && (
         <p className="field-error" id={reasoningErrorId} role="alert">
           {reasoningError}

@@ -5,7 +5,7 @@ import { DiagnosticPage } from "../features/diagnostic/DiagnosticPage";
 import { ResultPage } from "../features/results/ResultPage";
 import { HistoryPage } from "../features/history/HistoryPage";
 import { NotFoundPage } from "../features/home/NotFoundPage";
-import { ReadingNavigationProvider } from "../components/layout/AppShell";
+import { ReadingNavigationProvider } from "../components/providers/ReadingNavigationProvider";
 import "./App.css";
 
 function RouteFocusManager() {
@@ -16,11 +16,14 @@ function RouteFocusManager() {
       previousPathname.current = pathname;
       return;
     }
+
     if (previousPathname.current === pathname) return;
+
     previousPathname.current = pathname;
     document
       .querySelector<HTMLElement>("main h1, main [data-route-focus]")
       ?.focus({ preventScroll: true });
+
   }, [pathname]);
   return null;
 }

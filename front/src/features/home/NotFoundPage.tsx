@@ -7,9 +7,11 @@ export function NotFoundPage() {
       <main className="page">
         <h1 tabIndex={-1}>Página não encontrada</h1>
         <p className="lead">O endereço pode ter mudado ou estar incorreto.</p>
+
         <Link className="button primary" to="/">
           Voltar ao início
         </Link>
+        
       </main>
     </AppShell>
   );

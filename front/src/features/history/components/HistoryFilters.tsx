@@ -25,6 +25,7 @@ export function HistoryFilters({
           placeholder="Nome ou tema"
         />
       </label>
+
       <label>
         Desempenho
         <select
@@ -38,6 +39,7 @@ export function HistoryFilters({
           <option value="strong">Bom</option>
         </select>
       </label>
+
       <label>
         Atividade recomendada
         <select
