@@ -1,6 +1,6 @@
 import { useContext, useEffect, useRef, type JSX, type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { ReadingNavigationContext } from "../providers/ReadingNavigationProvider";
+import { ReadingNavigationContext } from "../providers/ReadingNavigationContext";
 
 export { ReadingNavigationProvider } from "../providers/ReadingNavigationProvider";
 

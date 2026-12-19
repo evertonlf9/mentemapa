@@ -7,6 +7,14 @@ import type {
   RecommendationDto,
 } from "@mentemapa/shared";
 
+type DiagnosticDraftResponse = {
+  sessionId: string;
+  studentName?: string;
+  questionIds?: string[];
+  answers: DiagnosticDraftAnswer["answer"][];
+  questions?: QuestionDto[];
+};
+
 const baseUrl = import.meta.env.VITE_API_URL ?? "";
 
 export class ApiError extends Error {
@@ -40,7 +48,6 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
 }
 
 export const apiClient = {
-
   getQuestions: (signal?: AbortSignal) =>
     request<{ topic: "fractions"; questions: QuestionDto[] }>(
       "/questions?topic=fractions",
@@ -64,17 +71,16 @@ export const apiClient = {
     ),
 
   getDiagnosticDraft: (sessionId: string, signal?: AbortSignal) =>
-    request<{ sessionId: string; studentName?: string; questionIds?: string[]; answers: DiagnosticDraftAnswer["answer"][]; questions?: QuestionDto[] }>(
-      "/diagnostics/drafts/" + sessionId,
-      { signal },
-    ),
+    request<DiagnosticDraftResponse>("/diagnostics/drafts/" + sessionId, {
+      signal,
+    }),
 
   getDiagnostic: (id: string, signal?: AbortSignal) =>
     request<DiagnosticResultDto>("/diagnostics/" + id, { signal }),
 
   listDiagnostics: (query: string, signal?: AbortSignal) =>
     request<PaginatedDiagnosticsDto>("/diagnostics?" + query, { signal }),
-  
+
   updateRecommendation: (
     diagnosticId: string,
     recommendationId: string,

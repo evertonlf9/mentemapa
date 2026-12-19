@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState, type JSX, type MouseEvent } from "react";
-import { useForm, type FieldPath } from "react-hook-form";
+import { useEffect, useRef, useState, type MouseEvent } from "react";
+import { useForm, useWatch, type FieldPath } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { Link } from "react-router-dom";
 import {
@@ -9,9 +9,8 @@ import {
 } from "@mentemapa/shared";
 import { AppShell } from "../../components/layout/AppShell";
 import { StatusMessage } from "../../components/feedback/StatusMessage";
-import { DemoFailureToggle } from "../../components/feedback/DemoFailureToggle";
-import { ProgressBar } from "../../components/progress/ProgressBar";
-import { QuestionStep } from "./components/QuestionStep";
+import { DiagnosticQuestionForm } from "./components/DiagnosticQuestionForm";
+import { ExitDiagnosticDialog } from "./components/ExitDiagnosticDialog";
 import {
   type DiagnosticAnswers,
   useDiagnosticSession,
@@ -26,12 +25,11 @@ type FormInput = {
 export function DiagnosticPage() {
   const [showExitDialog, setShowExitDialog] = useState(false);
   const exitLinkRef = useRef<HTMLAnchorElement>(null);
-  const stayButtonRef = useRef<HTMLButtonElement>(null);
   const {
     register,
     handleSubmit,
     getValues,
-    watch,
+    control,
     reset,
     setValue,
     setError,
@@ -42,8 +40,8 @@ export function DiagnosticPage() {
     defaultValues: { topic: "fractions", studentName: "", answers: [] },
   });
 
-  const currentAnswers = watch("answers");
-  const session = useDiagnosticSession({ answers: currentAnswers });
+  const answers = useWatch({ control, name: "answers" }) ?? [];
+  const session = useDiagnosticSession({ answers });
   const {
     answerSaveError,
     failNextAnswerSave,
@@ -71,28 +69,24 @@ export function DiagnosticPage() {
   }, [reset, sessionData]);
 
   function confirmExit(event: MouseEvent<HTMLAnchorElement>) {
-    const unfinished = getValues("answers").some(
+    const hasAnswers = getValues("answers").some(
       (answer) => answer.optionId || answer.reasoningId,
     );
-    if (unfinished) {
-      event.preventDefault();
-      setShowExitDialog(true);
-    }
+    if (!hasAnswers) return;
+    event.preventDefault();
+    setShowExitDialog(true);
   }
-
-  useEffect(() => {
-    if (showExitDialog) stayButtonRef.current?.focus();
-  }, [showExitDialog]);
 
   function validateAnswer(): boolean {
     const answer = getValues(("answers." + step) as "answers.0");
-    const parsed = diagnosticAnswerSchema.safeParse(answer);
-    if (parsed.success) {
+    const parsedAnswer = diagnosticAnswerSchema.safeParse(answer);
+    if (parsedAnswer.success) {
       clearErrors(("answers." + step + ".optionId") as FieldPath<FormInput>);
       clearErrors(("answers." + step + ".reasoningId") as FieldPath<FormInput>);
       return true;
     }
-    const issue = parsed.error.issues[0];
+
+    const issue = parsedAnswer.error.issues[0];
     const field = issue?.path[0] === "reasoningId" ? "reasoningId" : "optionId";
     setError(("answers." + step + "." + field) as FieldPath<FormInput>, {
       type: "schema",
@@ -101,7 +95,7 @@ export function DiagnosticPage() {
     return false;
   }
 
-  function setAnswer(field: "optionId" | "reasoningId", value: string) {
+  function updateAnswer(field: "optionId" | "reasoningId", value: string) {
     const path = ("answers." + step + "." + field) as FieldPath<FormInput>;
     setValue(path, value, { shouldDirty: true, shouldTouch: true });
     clearErrors(path);
@@ -115,23 +109,20 @@ export function DiagnosticPage() {
     );
   }
 
-  function loadingStatusMessage(): JSX.Element | null {
-    if (loading) {
-      return (
-        <AppShell>
-          <main className="page">
-            <StatusMessage
-              title="Carregando questões"
-              message="Estamos preparando seu diagnóstico…"
-            />
-          </main>
-        </AppShell>
-      );
-    }
-    return null;
+  if (loading) {
+    return (
+      <AppShell>
+        <main className="page">
+          <StatusMessage
+            title="Carregando questões"
+            message="Estamos preparando seu diagnóstico…"
+          />
+        </main>
+      </AppShell>
+    );
   }
 
-  function errorStatusMessage(): JSX.Element {
+  if (loadError || questions.length === 0) {
     return (
       <AppShell>
         <main className="page narrow">
@@ -141,172 +132,30 @@ export function DiagnosticPage() {
           <StatusMessage
             title="Não foi possível abrir o diagnóstico"
             message={loadError || "As questões ainda não estão disponíveis."}
-            action={{ label: "Tentar novamente", onClick: () => void load() }}
+            action={{ label: "Tentar novamente", onClick: load }}
           />
         </main>
       </AppShell>
     );
   }
 
-  const loadingState = loadingStatusMessage();
-  if (loadingState) return loadingState;
-
-  if (loadError || questions.length === 0) {
-    return errorStatusMessage();
-  }
-
   const question = questions[step];
-  if (!question) return errorStatusMessage();
-  const answerErrors = errors.answers?.[step];
-  const optionId = watch(
-    ("answers." + step + ".optionId") as FieldPath<FormInput>,
-  ) as string;
-  const reasoningId = watch(
-    ("answers." + step + ".reasoningId") as FieldPath<FormInput>,
-  ) as string;
-
-  function formState(): JSX.Element | null {
+  if (!question) {
     return (
-      <form onSubmit={handleSubmit(submitDiagnostic)} noValidate>
-        <label className="field-label" htmlFor="student-name">
-          Seu nome
-        </label>
-        <input
-          id="student-name"
-          className="text-input"
-          readOnly
-          required
-          maxLength={60}
-          aria-invalid={Boolean(errors.studentName)}
-          aria-describedby={
-            errors.studentName ? "diagnostic-name-error" : undefined
-          }
-          {...register("studentName")}
-        />
-        {errors.studentName?.message && (
-          <p className="field-error" id="diagnostic-name-error" role="alert">
-            {errors.studentName.message}
-          </p>
-        )}
-
-        <div className="question-progress" aria-live="polite">
-          <span>
-            Questão {step + 1} de {questions.length}
-          </span>
-          <span>{Math.round(((step + 1) / questions.length) * 100)}%</span>
-        </div>
-
-        <ProgressBar
-          value={step + 1}
-          max={questions.length}
-          label="Progresso do diagnóstico"
-        />
-        <QuestionStep
-          question={question}
-          index={step}
-          optionId={optionId || ""}
-          reasoningId={reasoningId || ""}
-          optionError={answerErrors?.optionId?.message}
-          reasoningError={answerErrors?.reasoningId?.message}
-          onOptionChange={(value) => setAnswer("optionId", value)}
-          onReasoningChange={(value) => setAnswer("reasoningId", value)}
-        />
-
-        <DemoFailureToggle
-          checked={failNextAnswerSave}
-          disabled={savingAnswer}
-          label="Simular falha ao salvar esta resposta"
-          onChange={setFailNextAnswerSave}
-        />
-
-        {answerSaveError && (
-          <p className="alert" role="alert">
-            {answerSaveError}
-          </p>
-        )}
-
-        {submitError && (
-          <p className="alert" role="alert" tabIndex={-1}>
-            {submitError}
-          </p>
-        )}
-        <div className="step-actions">
-          {step > 0 ? (
-            <button
-              className="button secondary"
-              type="button"
-              onClick={() => setStep((value) => value - 1)}
-            >
-              ← Anterior
-            </button>
-          ) : (
-            <span />
-          )}
-          {step < questions.length - 1 ? (
-            <button
-              className="button primary"
-              type="button"
-              disabled={savingAnswer}
-              onClick={() => void saveCurrentAnswerAndContinue()}
-            >
-              {savingAnswer ? "Salvando…" : "Próxima →"}
-            </button>
-          ) : (
-            <button
-              className="button primary"
-              type="submit"
-              disabled={isSubmitting}
-            >
-              {isSubmitting ? "Preparando seu mapa…" : "Ver meu mapa →"}
-            </button>
-          )}
-        </div>
-      </form>
+      <AppShell>
+        <main className="page narrow">
+          <StatusMessage
+            title="Questão indisponível"
+            message="Não encontramos esta etapa do diagnóstico. Tente recarregar."
+            action={{ label: "Tentar novamente", onClick: load }}
+          />
+        </main>
+      </AppShell>
     );
   }
 
-  function exitDialogState(): JSX.Element | null {
-    if (showExitDialog) {
-      return (
-        <div className="dialog-backdrop">
-          <section
-            className="confirm-dialog"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="exit-dialog-title"
-            aria-describedby="exit-dialog-description"
-          >
-            <h2 id="exit-dialog-title">Sair do diagnóstico?</h2>
-            <p id="exit-dialog-description">
-              Suas respostas ainda não foram enviadas. Se sair agora, você
-              perderá o progresso desta sessão.
-            </p>
-            <div className="step-actions">
-              <button
-                ref={stayButtonRef}
-                className="button secondary"
-                type="button"
-                onClick={() => {
-                  setShowExitDialog(false);
-                  exitLinkRef.current?.focus();
-                }}
-              >
-                Continuar respondendo
-              </button>
-              <Link
-                className="button primary"
-                to="/"
-                onClick={() => setShowExitDialog(false)}
-              >
-                Sair e descartar
-              </Link>
-            </div>
-          </section>
-        </div>
-      );
-    }
-    return null;
-  }
+  const answerErrors = errors.answers?.[step];
+  const currentAnswer = answers[step];
 
   return (
     <AppShell>
@@ -326,9 +175,38 @@ export function DiagnosticPage() {
           concluir.
         </p>
 
-        {formState()}
+        <DiagnosticQuestionForm
+          nameRegistration={register("studentName")}
+          nameError={errors.studentName?.message}
+          question={question}
+          questionIndex={step}
+          questionCount={questions.length}
+          optionId={currentAnswer?.optionId ?? ""}
+          reasoningId={currentAnswer?.reasoningId ?? ""}
+          optionError={answerErrors?.optionId?.message}
+          reasoningError={answerErrors?.reasoningId?.message}
+          answerSaveError={answerSaveError}
+          submitError={submitError}
+          savingAnswer={savingAnswer}
+          isSubmitting={isSubmitting}
+          failNextAnswerSave={failNextAnswerSave}
+          onSubmit={handleSubmit(submitDiagnostic)}
+          onOptionChange={(value) => updateAnswer("optionId", value)}
+          onReasoningChange={(value) => updateAnswer("reasoningId", value)}
+          onFailNextAnswerSaveChange={setFailNextAnswerSave}
+          onPrevious={() => setStep((current) => current - 1)}
+          onNext={() => void saveCurrentAnswerAndContinue()}
+        />
 
-        {exitDialogState()}
+        {showExitDialog && (
+          <ExitDiagnosticDialog
+            onStay={() => {
+              setShowExitDialog(false);
+              exitLinkRef.current?.focus();
+            }}
+            onExit={() => setShowExitDialog(false)}
+          />
+        )}
       </main>
     </AppShell>
   );

@@ -42,8 +42,10 @@ export function useDiagnosticSession({ answers }: UseDiagnosticSessionOptions) {
   const navigate = useNavigate();
   const [questions, setQuestions] = useState<QuestionDto[]>([]);
   const [step, setStep] = useState(0);
-  const [loading, setLoading] = useState(true);
-  const [loadError, setLoadError] = useState("");
+  const [loadAttempt, setLoadAttempt] = useState(0);
+  const [loadState, setLoadState] = useState({ attempt: -1, error: "" });
+  const loading = loadState.attempt !== loadAttempt;
+  const loadError = loading ? "" : loadState.error;
   const [submitError, setSubmitError] = useState("");
   const [savingAnswer, setSavingAnswer] = useState(false);
   const [answerSaveError, setAnswerSaveError] = useState("");
@@ -53,78 +55,80 @@ export function useDiagnosticSession({ answers }: UseDiagnosticSessionOptions) {
     readCachedSession()?.sessionId ?? crypto.randomUUID(),
   );
 
-  const load = useCallback(async (signal?: AbortSignal) => {
-    setLoading(true);
-    setLoadError("");
-
-    const parsedName = studentNameSchema.safeParse(
-      window.sessionStorage.getItem(studentNameKey),
-    );
-    if (!parsedName.success) {
-      navigate("/", { replace: true });
-      setLoading(false);
-      return;
-    }
-
-    try {
-      const cached = readCachedSession();
-      sessionIdRef.current = cached?.sessionId ?? sessionIdRef.current;
-      const draft = await apiClient.getDiagnosticDraft(
-        sessionIdRef.current,
-        signal,
-      );
-      if (signal?.aborted) return;
-
-      const questionList =
-        draft.questions ??
-        cached?.questions ??
-        (await apiClient.getQuestions(signal)).questions;
-      if (signal?.aborted) return;
-
-      const restoredAnswers = questionList.map(
-        (question) =>
-          cached?.answers.find((answer) => answer.questionId === question.id) ??
-          draft.answers.find((answer) => answer.questionId === question.id) ?? {
-            questionId: question.id,
-            optionId: "",
-            reasoningId: "",
-          },
-      );
-      const restoredStep = Math.min(
-        Math.max(cached?.step ?? draft.answers.length, 0),
-        questionList.length - 1,
-      );
-
-      setQuestions(questionList);
-      setStep(restoredStep);
-      setSessionData({ studentName: parsedName.data, answers: restoredAnswers });
-      window.localStorage.setItem(
-        sessionCacheKey,
-        JSON.stringify({
-          sessionId: sessionIdRef.current,
-          questions: questionList,
-          answers: restoredAnswers,
-          step: restoredStep,
-        } satisfies CachedSession),
-      );
-    } catch (problem) {
-      if (!signal?.aborted) {
-        setLoadError(
-          problem instanceof Error
-            ? problem.message
-            : "Não foi possível carregar as questões.",
-        );
-      }
-    } finally {
-      if (!signal?.aborted) setLoading(false);
-    }
-  }, [navigate]);
-
   useEffect(() => {
     const controller = new AbortController();
-    void load(controller.signal);
+
+    async function loadSession() {
+      const parsedName = studentNameSchema.safeParse(
+        window.sessionStorage.getItem(studentNameKey),
+      );
+      if (!parsedName.success) {
+        navigate("/", { replace: true });
+        return;
+      }
+
+      try {
+        const cached = readCachedSession();
+        sessionIdRef.current = cached?.sessionId ?? sessionIdRef.current;
+        const draft = await apiClient.getDiagnosticDraft(
+          sessionIdRef.current,
+          controller.signal,
+        );
+        if (controller.signal.aborted) return;
+
+        const questionList =
+          draft.questions ??
+          cached?.questions ??
+          (await apiClient.getQuestions(controller.signal)).questions;
+        if (controller.signal.aborted) return;
+
+        const restoredAnswers = questionList.map(
+          (question) =>
+            cached?.answers.find((answer) => answer.questionId === question.id) ??
+            draft.answers.find((answer) => answer.questionId === question.id) ?? {
+              questionId: question.id,
+              optionId: "",
+              reasoningId: "",
+            },
+        );
+        const restoredStep = Math.min(
+          Math.max(cached?.step ?? draft.answers.length, 0),
+          questionList.length - 1,
+        );
+
+        setQuestions(questionList);
+        setStep(restoredStep);
+        setSessionData({ studentName: parsedName.data, answers: restoredAnswers });
+        window.localStorage.setItem(
+          sessionCacheKey,
+          JSON.stringify({
+            sessionId: sessionIdRef.current,
+            questions: questionList,
+            answers: restoredAnswers,
+            step: restoredStep,
+          } satisfies CachedSession),
+        );
+        setLoadState({ attempt: loadAttempt, error: "" });
+      } catch (problem) {
+        if (!controller.signal.aborted) {
+          setLoadState({
+            attempt: loadAttempt,
+            error:
+              problem instanceof Error
+                ? problem.message
+                : "Não foi possível carregar as questões.",
+          });
+        }
+      }
+    }
+
+    void loadSession();
     return () => controller.abort();
-  }, [load]);
+  }, [loadAttempt, navigate]);
+
+  const load = useCallback(() => {
+    setLoadAttempt((attempt) => attempt + 1);
+  }, []);
 
   useEffect(() => {
     if (questions.length === 0) return;

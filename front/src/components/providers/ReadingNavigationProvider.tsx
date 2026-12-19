@@ -1,14 +1,5 @@
-import { createContext, type ReactNode, useState } from "react";
-
-type ReadingNavigation = {
-  enabled: boolean;
-  toggle: () => void;
-};
-
-export const ReadingNavigationContext = createContext<ReadingNavigation>({
-  enabled: false,
-  toggle: () => undefined,
-});
+import { type ReactNode, useState } from "react";
+import { ReadingNavigationContext } from "./ReadingNavigationContext";
 
 export function ReadingNavigationProvider({
   children,
